@@ -1,0 +1,108 @@
+# Configuración del proyecto "másteres": clasificar cada máster en rama y sub-área.
+# Las rutas son relativas a la carpeta desde la que se lanza el CLI (raíz del repo).
+proyecto: masters
+version_prompt: p1          # súbela si cambias el texto del prompt: invalida la caché de resultados
+
+# --- Datos de entrada (CSV o XLSX) ---
+entrada: data/masters.csv
+columnas:
+  id: id
+  texto: nombre
+  rama_real: rama_real          # etiqueta real = golden set
+  sub_area_real: sub_area_real
+ejemplos_ids: [13, 32, 38, 22, 268]   # few-shot fijo (sus etiquetas salen del propio CSV)
+
+# --- Proveedor y modelo ---
+proveedor: simulado           # simulado | openai | gemini | claude
+modelos:
+  simulado: reglas-v1
+  openai: gpt-4o-mini
+  gemini: gemini-2.0-flash
+  claude: claude-3-5-haiku-latest
+temperatura: 0.0
+tamano_lote: 20               # registros por llamada
+timeout_s: 60
+
+# Precios en USD por 1M de tokens (revísalos en la web de cada proveedor antes de una corrida real).
+precios:
+  reglas-v1:               {entrada_1m: 0.15, salida_1m: 0.60}   # simulado: usa los de un modelo pequeño
+  gpt-4o-mini:             {entrada_1m: 0.15, salida_1m: 0.60}
+  gemini-2.0-flash:        {entrada_1m: 0.10, salida_1m: 0.40}
+  claude-3-5-haiku-latest: {entrada_1m: 0.80, salida_1m: 4.00}
+
+# --- Estabilidad ---
+concurrencia: {inicial: 2, maxima: 6}   # AIMD se mueve entre 1 y "maxima"
+reintentos: {maximos: 6, base_s: 0.5, tope_s: 20.0}
+breaker: {umbral_fallos: 5, recuperacion_s: 2.0}
+max_reparaciones: 2
+presupuesto_usd: 1.00         # si se supera, la corrida se detiene limpiamente
+
+# --- Validar antes de aplicar ---
+umbral_confianza: 0.85
+almacen: runs/lotes.db
+salida: runs
+
+# --- Solo para el proveedor simulado: fallas inyectadas (reproducibles con la semilla) ---
+simulador:
+  semilla: 42
+  latencia_ms: 15
+  p_429: 0.05
+  p_500: 0.03
+  p_timeout: 0.02
+  p_json_roto: 0.06
+  p_contrato: 0.02            # por registro: etiqueta fuera de catálogo o incoherente (obliga a reparar)
+  p_falla_reparacion: 0.35    # por registro: la reparación tampoco sale bien -> "invalido"
+  caida: {desde_llamada: 12, cantidad: 6}   # 6 llamadas seguidas con 503: abre el breaker
+
+catalogo:
+  ARTES_HUMANIDADES:
+    - BELLAS_ARTES_DISENO
+    - ESTUDIOS_HUMANISTICOS
+    - FILOSOFIA_ETICA
+    - HISTORIA_ARQUEOLOGIA
+    - LINGUISTICA_TRADUCCION
+    - LITERATURA_ESTUDIOS_LITERARIOS
+    - MUSICA_ARTES_ESCENICAS
+    - PATRIMONIO_GESTION_CULTURAL
+  CIENCIAS:
+    - AGROALIMENTACION
+    - BIOLOGIA_CIENCIAS_VIDA
+    - CIENCIA_MATERIALES
+    - ESTADISTICA_CIENCIA_DATOS
+    - FISICA
+    - MATEMATICAS
+    - MEDIO_AMBIENTE_SOSTENIBILIDAD
+    - QUIMICA
+  CIENCIAS_SALUD:
+    - ENFERMERIA_CUIDADOS
+    - FARMACIA_FARMACOLOGIA
+    - FISIOTERAPIA_REHABILITACION
+    - MEDICINA_CLINICA
+    - NUTRICION_DIETETICA
+    - PSICOLOGIA_CLINICA
+    - SALUD_PUBLICA_EPIDEMIOLOGIA
+  CIENCIAS_SOCIALES_JURIDICAS:
+    - ADE_GESTION_EMPRESARIAL
+    - CIENCIAS_DEPORTE_EF
+    - COMUNICACION_PERIODISMO
+    - DERECHO_CIENCIAS_JURIDICAS
+    - ECONOMIA_FINANZAS
+    - EDUCACION_PEDAGOGIA
+    - MARKETING_PUBLICIDAD
+    - PSICOLOGIA
+    - RELACIONES_INTERNACIONALES
+    - RRHH_ORGANIZACION
+    - SOCIOLOGIA_CIENCIAS_POLITICAS
+    - TRABAJO_SOCIAL
+    - TURISMO_HOSTELERIA
+  INGENIERIA_ARQUITECTURA:
+    - CIBERSEGURIDAD_IA
+    - ING_AGROFORESTAL
+    - ING_BIOMEDICA_BIOTECNOLOGIA
+    - ING_CIVIL_ARQUITECTURA
+    - ING_ELECTRICA_ELECTRONICA
+    - ING_ENERGETICA_RENOVABLES
+    - ING_INDUSTRIAL_MECANICA
+    - ING_INFORMATICA_SOFTWARE
+    - ING_QUIMICA_MATERIALES
+    - TELECOMUNICACIONES_REDES

@@ -1,0 +1,917 @@
+id,universidad,nombre,rama_real,sub_area_real
+20,UAL,Máster en Enseñanza de la Lengua y la Literatura Españolas para profesorado de Español como Lengua Extranjera,ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+21,UAL,Máster en Especialización en Gestión Cultural: Investigación y ejercicio profesional avanzados,ARTES_HUMANIDADES,PATRIMONIO_GESTION_CULTURAL
+22,UAL,Máster en Estudios Avanzados en Historia: El Mundo Mediterráneo Occidental,ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+23,UAL,Máster en Estudios Ingleses Avanzados,ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+28,UAL,Máster en Historia del Arte y Cultura Visual,ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+62,UCA,Máster en Arqueología Náutica y Subacuática,ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+66,UCA,Máster en Ciencias del Lenguaje y sus Aplicaciones,ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+81,UCA,Máster en Estudios Hispánicos,ARTES_HUMANIDADES,LITERATURA_ESTUDIOS_LITERARIOS
+103,UCA,Máster en Investigación y Análisis del Flamenco,ARTES_HUMANIDADES,MUSICA_ARTES_ESCENICAS
+104,UCA,Máster en Investigación y Análisis del Flamenco (si aplica como social),ARTES_HUMANIDADES,MUSICA_ARTES_ESCENICAS
+114,UCA,"Máster en Patrimonio, Arqueología e Historia Marítima",ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+120,UCA,Máster en Producción de Cultura / Investigación e intervención comunitaria para la transformación e inclusión social,ARTES_HUMANIDADES,PATRIMONIO_GESTION_CULTURAL
+135,UCO,"Máster en Español: Lengua, Literatura, Historia O Enseñanza . Itinerario Lengua Y Lingüística, Historia Y Literatura Hispánica",ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+145,UCO,Máster en Cinematografía,ARTES_HUMANIDADES,MUSICA_ARTES_ESCENICAS
+155,UCO,Máster en Enseñanza Bilingüe Y Aprendizaje Integrado De Contenidos Y Lenguas Extranjeras (A Distancia Y En Inglés),ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+156,UCO,Máster en Enseñanza Bilingüe Y Aprendizaje Integrado De Contenidos Y Lenguas Extranjeras (A Distancia Y En Inglés),ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+157,UCO,"Máster en Español: Lengua, Literatura, Historia O Enseñanza . Itinerario Enseñanza De Español Como Lengua Extranjera (Eele)",ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+159,UCO,"Máster en Estudios Ingleses Avanzados: Lingüística Cognitiva, Literatura y Educación Bilingüe",ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+161,UCO,Máster en Gestion Del Patrimonio Desde El Municipio,ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+193,UCO,Máster en Investigación y Análisis del Flamenco,ARTES_HUMANIDADES,MUSICA_ARTES_ESCENICAS
+199,UCO,"Máster en Pluralismo Religioso: Judíos, Griegos y Árabes desde la Tardoantigüedad a la Edad Moderna",ARTES_HUMANIDADES,ESTUDIOS_HUMANISTICOS
+200,UCO,"Máster en Pluralismo Religioso: Judíos, Griegos y Árabes desde la Tardoantigüedad a la Edad Moderna )",ARTES_HUMANIDADES,ESTUDIOS_HUMANISTICOS
+232,UCO,Máster en Traducción Especializada Inglés/Francés/Alemán-Español.,ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+238,UGR,Máster en Arqueología,ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+239,UGR,Máster en Artes Visuales Y Educacion: Un Enfoque Construccionista,ARTES_HUMANIDADES,BELLAS_ARTES_DISENO
+243,UGR,Máster en Estudios Hispánicos,ARTES_HUMANIDADES,LITERATURA_ESTUDIOS_LITERARIOS
+244,UGR,Máster en Investigación y Análisis del Flamenco,ARTES_HUMANIDADES,MUSICA_ARTES_ESCENICAS
+245,UGR,"Máster en Patrimonio, Arqueología e Historia Marítima",ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+246,UGR,Máster en Producción de Cultura / Investigación e intervención comunitaria para la transformación e inclusión social,ARTES_HUMANIDADES,PATRIMONIO_GESTION_CULTURAL
+250,UNICAN,Máster Universitario Del Mediterráneo al Atlántico: La Construcción de Europa entre el Mundo Antiguo y Medieval,ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+265,UNICAN,Máster Universitario en Enseñanza del Español como Lengua Extranjera,ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+269,UNICAN,Máster Universitario en Historia Contemporánea,ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+270,UNICAN,"Máster Universitario en Historia Moderna: ""Monarquía de España"" Siglos XVI-XVIII",ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+286,UNICAN,Máster Universitario en Patrimonio Histórico y Territorial,ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+287,UNICAN,Máster Universitario en Prehistoria y Arqueología,ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+290,UNICAN,Máster Universitario en Recursos Territoriales y Estrategias de Ordenación,ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+312,UNIOVI,Máster Universitario en Español como Lengua Extranjera,ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+313,UNIOVI,Máster Universitario en Estudios Avanzados en Historia del Arte: Investigación y Gestión,ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+314,UNIOVI,"Máster Universitario en Estudios de la Ciencia, la Tecnología y la Innovación",ARTES_HUMANIDADES,ESTUDIOS_HUMANISTICOS
+318,UNIOVI,Máster Universitario en Género y Diversidad,ARTES_HUMANIDADES,ESTUDIOS_HUMANISTICOS
+319,UNIOVI,Máster Universitario en Historia y Análisis Sociocultural,ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+334,UNIOVI,Máster Universitario en Lengua Española y Lingüística,ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+338,UNIOVI,Máster Universitario en Patrimonio Musical,ARTES_HUMANIDADES,MUSICA_ARTES_ESCENICAS
+345,UNIOVI,Máster Universitario en Recursos Territoriales y Estrategias de Ordenación,ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+348,UDC,Máster Ineruniversitario en Lingüística Aplicada,ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+350,UDC,Máster Interuniversitario en Arqueología y Ciencias de la Antigüedad,ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+363,UDC,Máster Interuniversitario en Estudios Ingleses Avanzados y sus Aplicaciones,ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+390,UDC,"Máster Universitario en Estudios Avanzados en Museos, Archivos y Bibliotecas",ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+396,UDC,"Máster Universitario en Literatura, Cultura y Diversidad",ARTES_HUMANIDADES,LITERATURA_ESTUDIOS_LITERARIOS
+399,UDC,Máster Universitario en Patrimonio Cultural Digital,ARTES_HUMANIDADES,PATRIMONIO_GESTION_CULTURAL
+407,UDC,Máster Universitario en Tecnología Textil y Moda Sostenible,ARTES_HUMANIDADES,PATRIMONIO_GESTION_CULTURAL
+408,USC,Master Universitario de Arqueología y Ciencias de la Antigüedad,ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+415,USC,Máster Universitario Erasmus Mundus en Lexicografía (2ªed),ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+424,USC,Máster Universitario en Dirección de Actividades Educativas en la Naturaleza,ARTES_HUMANIDADES,PATRIMONIO_GESTION_CULTURAL
+431,USC,Máster Universitario en Enseñanza de Español como Lengua Extranjera o Segunda Lengua,ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+432,USC,Máster Universitario en Estudios Ingleses Avanzados y sus Aplicaciones,ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+434,USC,"Máster Universitario en Estudios Medievales Europeos: Imágenes, Textos y Contextos",ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+435,USC,Máster Universitario en Estudios de la Literatura y de la Cultura,ARTES_HUMANIDADES,LITERATURA_ESTUDIOS_LITERARIOS
+436,USC,Máster Universitario en Filosofía: Conocimiento y Ciudadanía,ARTES_HUMANIDADES,FILOSOFIA_ETICA
+440,USC,Máster Universitario en Gestión del Arte y el Patrimonio Cultural,ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+443,USC,Máster Universitario en Historia Contemporánea (3ªed),ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+444,USC,Máster Universitario en Historia Moderna: Monarquía de España Siglos XVI-XVIII,ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+458,USC,Máster Universitario en Lingüística Aplicada,ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+463,USC,Máster Universitario en Patrimonio Cultural Digital,ARTES_HUMANIDADES,PATRIMONIO_GESTION_CULTURAL
+475,USC,Máster Universitario en Servicios Culturales (4ª edición) (HIBRIDA),ARTES_HUMANIDADES,PATRIMONIO_GESTION_CULTURAL
+493,UVIGO,Máster Universitario en Creación Artística Contemporánea,ARTES_HUMANIDADES,BELLAS_ARTES_DISENO
+497,UVIGO,Máster Universitario en Enseñanza del Español como Lengua Extranjera o Segunda Lengua,ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+509,UVIGO,Máster Universitario en Lingüística Aplicada,ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+510,UVIGO,"Máster Universitario en Literatura Dramática, Música y Artes Escénicas",ARTES_HUMANIDADES,MUSICA_ARTES_ESCENICAS
+519,UVIGO,Máster Universitario en Tradución Multimedia,ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+520,UVIGO,"Máster Universitario en Valoración, Gestión y Protección del Patrimonio Cultural",ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+521,UVIGO,Máster en Arqueología y Ciencias Antiguas,ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+527,UVIGO,Máster en Dirección de Arte Publicitaria,ARTES_HUMANIDADES,BELLAS_ARTES_DISENO
+529,UVIGO,Máster en Diseño de Moda y Dirección Creativa,ARTES_HUMANIDADES,BELLAS_ARTES_DISENO
+531,UVIGO,Máster en Estudios Ingleses Avanzados y sus Aplicaciones,ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+544,UVIGO,Máster en Traducción para la Comunicación Internacional,ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+562,UBU,Máster Universitario en Patrimonio y Comunicación,ARTES_HUMANIDADES,PATRIMONIO_GESTION_CULTURAL
+592,USAL,"Máster Universitario en Estudios Avanzados de Lenguas, Literaturas y Culturas de Asia Oriental",ARTES_HUMANIDADES,LITERATURA_ESTUDIOS_LITERARIOS
+593,USAL,"Máster Universitario en Estudios Avanzados e Investigación en Historia (Sociedades, Poderes, Identidades)",ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+595,USAL,Máster Universitario en Estudios Avanzados en Filosofía (Interuniversitria),ARTES_HUMANIDADES,FILOSOFIA_ETICA
+596,USAL,Máster Universitario en Estudios Avanzados en Historia del Arte,ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+597,USAL,Máster Universitario en Estudios Avanzados en Producción y Prácticas Artísticas,ARTES_HUMANIDADES,BELLAS_ARTES_DISENO
+598,USAL,Máster Universitario en Estudios Ingleses Avanzados: Lenguas y Culturas en Contacto (Interuniversitario),ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+604,USAL,Máster Universitario en Evaluación y Gestión del Patrimonio Cultural,ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+617,USAL,Máster Universitario en Investigación Lingüística,ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+619,USAL,Máster Universitario en La Enseñanza del Español como Lengua Extranjera,ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+621,USAL,Máster Universitario en Lengua y Cultura Hispánicas (semi-presencial),ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+622,USAL,"Máster Universitario en Lenguas, Culturas y Sociedades Europeas en Contacto / European Languages, Cultures and Societies in Contact",ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+623,USAL,"Máster Universitario en Literatura Española e Hispanoamericana, Teoría de la Literatura y Literatura Comparada",ARTES_HUMANIDADES,LITERATURA_ESTUDIOS_LITERARIOS
+624,USAL,Máster Universitario en Lógica y Filosofía de la Ciencia,ARTES_HUMANIDADES,FILOSOFIA_ETICA
+626,USAL,Máster Universitario en Música Hispana,ARTES_HUMANIDADES,MUSICA_ARTES_ESCENICAS
+630,USAL,Máster Universitario en Patrimonio Textual y Humanidades Digitales,ARTES_HUMANIDADES,ESTUDIOS_HUMANISTICOS
+639,USAL,Máster Universitario en Textos de la Antigüedad Clásica y su Pervivencia,ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+640,USAL,Máster Universitario en Traducción y Mediación Intercultural,ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+643,UVA,Máster Interuniversitario en Estudios Avanzados en Filosofía,ARTES_HUMANIDADES,FILOSOFIA_ETICA
+644,UVA,Máster Interuniversitario en Estudios Ingleses Avanzados: Lenguas y Culturas en Contacto,ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+652,UVA,Máster Interuniversitario en Textos de la Antigüedad Clásica y su Pervivencia,ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+663,UVA,Máster Universitario en Español como Lengua Extranjera: Enseñanza e Investigación,ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+664,UVA,"Máster Universitario en Europa y el Mundo Atlántico. Poder, Cultura y Sociedad",ARTES_HUMANIDADES,ESTUDIOS_HUMANISTICOS
+685,UVA,Máster Universitario en Lógica y Filosofía de la Ciencia Semipresencial,ARTES_HUMANIDADES,FILOSOFIA_ETICA
+687,UVA,Máster Universitario en Música HispanaSemipresencial,ARTES_HUMANIDADES,MUSICA_ARTES_ESCENICAS
+694,UVA,Máster Universitario en Traducción en Entornos Digitales Multilingües,ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+704,USAL,Máster Universitario en Cultura y Pensamiento Europeo: Tradición y Pervivencia Semi-Presencial,ARTES_HUMANIDADES,ESTUDIOS_HUMANISTICOS
+721,USAL,Máster Universitario en Lingüística y Enseñanza del Español como Lengua Extranjera,ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+750,UPNA,"Máster Universitario en Género, Mujeres e Igualdad",ARTES_HUMANIDADES,ESTUDIOS_HUMANISTICOS
+751,UPNA,Máster Universitario en Historia y Memoria,ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+776,EHU,Máster Interuniversitario en Historia Contemporánea,ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+781,EHU,Máster Universitario en Adquisición de Lenguas en Contextos Multilingües (LAMS) / Language Acquisition in Multilingual Settings (LAMS),ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+787,EHU,Máster Universitario en Arte Contemporáneo Tecnológico y Performativo,ARTES_HUMANIDADES,BELLAS_ARTES_DISENO
+792,EHU,Máster Universitario en Cerámica: Arte y Función,ARTES_HUMANIDADES,BELLAS_ARTES_DISENO
+797,EHU,Máster Universitario en Conservación y Exhibición de Arte Contemporáneo (CYXAC),ARTES_HUMANIDADES,BELLAS_ARTES_DISENO
+811,EHU,"Máster Universitario en Filosofía: Ciencia, Sociedad, Tecnología",ARTES_HUMANIDADES,FILOSOFIA_ETICA
+832,EHU,Máster Universitario en Investigación y Creación en Arte,ARTES_HUMANIDADES,BELLAS_ARTES_DISENO
+833,EHU,Máster Universitario en Lingüística Teórica y Experimental,ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+834,EHU,Máster Universitario en Lingüística y Filología Vascas / Euskal Hizkuntzalaritza eta Filologia,ARTES_HUMANIDADES,LINGUISTICA_TRADUCCION
+835,EHU,Máster Universitario en Literatura Comparada y Estudios Literarios,ARTES_HUMANIDADES,LITERATURA_ESTUDIOS_LITERARIOS
+842,EHU,Máster Universitario en Pintura,ARTES_HUMANIDADES,BELLAS_ARTES_DISENO
+853,UCLM,M.U. en Investigación en Prácticas Artísticas y Visuales,ARTES_HUMANIDADES,BELLAS_ARTES_DISENO
+854,UCLM,"M.U. en Grabado, Diseño Gráfico y Documentos de Valor",ARTES_HUMANIDADES,BELLAS_ARTES_DISENO
+855,UCLM,M.U. en Patrimonio Histórico: Investigación y Gestión,ARTES_HUMANIDADES,HISTORIA_ARQUEOLOGIA
+856,UCLM,M.U. en Investigación Musical,ARTES_HUMANIDADES,MUSICA_ARTES_ESCENICAS
+857,UCLM,M.U. en Antropología Aplicada: entre la Diversidad y la Globalización,ARTES_HUMANIDADES,ESTUDIOS_HUMANISTICOS
+858,UCLM,"M.U. en Investigación en Humanidades, Cultura y Sociedad",ARTES_HUMANIDADES,ESTUDIOS_HUMANISTICOS
+859,UCLM,M.U. en Investigación en Letras y Humanidades,ARTES_HUMANIDADES,ESTUDIOS_HUMANISTICOS
+5,UAL,Máster en Bioeconomía circular y sostenibilidad,CIENCIAS,MEDIO_AMBIENTE_SOSTENIBILIDAD
+6,UAL,Máster en Biotecnología industrial y agroalimentaria,CIENCIAS,AGROALIMENTACION
+7,UAL,Máster en Biotecnología industrial y agroalimentaria,CIENCIAS,AGROALIMENTACION
+17,UAL,Máster en Educación Ambiental para la Sostenibilidad,CIENCIAS,MEDIO_AMBIENTE_SOSTENIBILIDAD
+19,UAL,Máster en Energía Solar,CIENCIAS,MEDIO_AMBIENTE_SOSTENIBILIDAD
+29,UAL,Máster en Horticultura Mediterránea bajo Invernadero,CIENCIAS,AGROALIMENTACION
+42,UAL,Máster en Laboratorio avanzado de Química,CIENCIAS,QUIMICA
+45,UAL,Máster en Matemáticas,CIENCIAS,MATEMATICAS
+56,UAL,Máster en Uso sostenible de recursos naturales y servicios ecosistémicos,CIENCIAS,MEDIO_AMBIENTE_SOSTENIBILIDAD
+59,UCA,Máster en Acuicultura y Pesca,CIENCIAS,AGROALIMENTACION
+60,UCA,Máster en Agroalimentación,CIENCIAS,AGROALIMENTACION
+63,UCA,Máster en Bioeconomía circular y sostenibilidad,CIENCIAS,MEDIO_AMBIENTE_SOSTENIBILIDAD
+64,UCA,Máster en Biomedicina,CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+65,UCA,Máster en Biotecnología,CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+68,UCA,Máster en Conservación y Gestión del Medio Natural,CIENCIAS,MEDIO_AMBIENTE_SOSTENIBILIDAD
+79,UCA,Máster en Educación Ambiental para la Sostenibilidad,CIENCIAS,MEDIO_AMBIENTE_SOSTENIBILIDAD
+80,UCA,Máster en Energía Solar,CIENCIAS,MEDIO_AMBIENTE_SOSTENIBILIDAD
+89,UCA,Máster en Horticultura Mediterránea bajo Invernadero,CIENCIAS,AGROALIMENTACION
+105,UCA,Máster en Laboratorio avanzado de Química / Química médica,CIENCIAS,QUIMICA
+109,UCA,Máster en Matemáticas,CIENCIAS,MATEMATICAS
+112,UCA,Máster en Nanociencia y Tecnología de Materiales,CIENCIAS,CIENCIA_MATERIALES
+113,UCA,Máster en Oceanografía,CIENCIAS,MEDIO_AMBIENTE_SOSTENIBILIDAD
+130,UCA,Máster en Uso sostenible de recursos naturales y servicios ecosistémicos,CIENCIAS,MEDIO_AMBIENTE_SOSTENIBILIDAD
+138,UCO,Máster en Agroalimentación,CIENCIAS,AGROALIMENTACION
+142,UCO,Máster en Avances en Ciencias Gastronómicas,CIENCIAS,AGROALIMENTACION
+144,UCO,Máster en Biotecnología,CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+151,UCO,"Máster en Electroquímica, Ciencia y Tecnología",CIENCIAS,QUIMICA
+154,UCO,Máster en Energías Renovables Distribuidas,CIENCIAS,MEDIO_AMBIENTE_SOSTENIBILIDAD
+162,UCO,Máster en Gestión Ambiental y Biodiversidad,CIENCIAS,MEDIO_AMBIENTE_SOSTENIBILIDAD
+198,UCO,Máster en Olivicultura y Elaiotecnia,CIENCIAS,AGROALIMENTACION
+221,UCO,Máster en Protección Vegetal,CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+225,UCO,Máster en Química Aplicada (NTERUNIVERSITARIA),CIENCIAS,QUIMICA
+230,UCO,Máster en Tecnología Física: Investigación y Aplicaciones,CIENCIAS,FISICA
+234,UGR,Master en Antropologia Fisica Y Forense,CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+235,UGR,Master en Biología Molecular Aplicada A Empresas Biotecnológicas (Bioenterprise),CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+236,UGR,Máster en Agroalimentación,CIENCIAS,AGROALIMENTACION
+240,UGR,Máster en Atención Farmacéutica,CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+241,UGR,Máster en Avances En Biología Agraria Y Acuicultura,CIENCIAS,AGROALIMENTACION
+257,UNICAN,Máster Universitario en Ciencia de Datos / Master in Data Science,CIENCIAS,ESTADISTICA_CIENCIA_DATOS
+258,UNICAN,Máster Universitario en Ciencia e Ingeniería de la Luz,CIENCIAS,FISICA
+268,UNICAN,Máster Universitario en Física de Partículas y del Cosmos,CIENCIAS,FISICA
+284,UNICAN,Máster Universitario en Matemáticas y Computación,CIENCIAS,MATEMATICAS
+285,UNICAN,Máster Universitario en Nuevos Materiales,CIENCIAS,CIENCIA_MATERIALES
+288,UNICAN,Máster Universitario en Protección Radiológica Ambiental,CIENCIAS,MEDIO_AMBIENTE_SOSTENIBILIDAD
+289,UNICAN,Máster Universitario en Química Teórica y Modelización Computacional,CIENCIAS,QUIMICA
+295,UNIOVI,Máster Universitario en Análisis de Datos para la Inteligencia de Negocios,CIENCIAS,ESTADISTICA_CIENCIA_DATOS
+300,UNIOVI,Máster Universitario en Biotecnología Alimentaria,CIENCIAS,AGROALIMENTACION
+301,UNIOVI,Máster Universitario en Biotecnología Aplicada a la Conservación y Gestión Sostenible de Recursos Vegetales,CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+302,UNIOVI,Máster Universitario en Biotecnología del Medio Ambiente y la Salud,CIENCIAS,MEDIO_AMBIENTE_SOSTENIBILIDAD
+304,UNIOVI,Máster Universitario en Ciencias Analíticas y Bioanalíticas,CIENCIAS,QUIMICA
+305,UNIOVI,Máster Universitario en Conservación Marina,CIENCIAS,MEDIO_AMBIENTE_SOSTENIBILIDAD
+316,UNIOVI,"Máster Universitario en Física Avanzada: Partículas, Astrofísica, Nanofísica y Materiales Cuánticos",CIENCIAS,FISICA
+335,UNIOVI,"Máster Universitario en Modelización e Investigación Matemática, Estadística y Computación",CIENCIAS,ESTADISTICA_CIENCIA_DATOS
+342,UNIOVI,Máster Universitario en Química Teórica y Modelización Computacional,CIENCIAS,QUIMICA
+343,UNIOVI,Máster Universitario en Química y Desarrollo Sostenible,CIENCIAS,QUIMICA
+344,UNIOVI,Máster Universitario en Recursos Geológicos e Ingeniería Geológica,CIENCIAS,MEDIO_AMBIENTE_SOSTENIBILIDAD
+349,UDC,Máster Interuniversitario en Acuicultura,CIENCIAS,AGROALIMENTACION
+351,UDC,"Máster Interuniversitario en Biodiversidad Terrestre: Caracterización, Conservación y Gestión",CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+352,UDC,Máster Interuniversitario en Biofabricación,CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+353,UDC,Máster Interuniversitario en Biología Marina,CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+354,UDC,Máster Interuniversitario en Biotecnología Avanzada,CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+356,UDC,Máster Interuniversitario en Ciencia y Tecnologías de Información Cuántica,CIENCIAS,FISICA
+369,UDC,Máster Interuniversitario en Investigación Química y Química Industrial,CIENCIAS,QUIMICA
+375,UDC,Máster Interuniversitario en Técnicas Estadísticas,CIENCIAS,ESTADISTICA_CIENCIA_DATOS
+380,UDC,"Máster Universitario en Biología Molecular, Celular y Genética",CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+381,UDC,"Máster Universitario en Ciencias, Tecnología y Gestión Ambiental",CIENCIAS,MEDIO_AMBIENTE_SOSTENIBILIDAD
+410,USC,Máster Interuniversitario en Acuicultura,CIENCIAS,AGROALIMENTACION
+411,USC,"Máster Interuniversitario en Biodiversidad Terrestre: Caracterización, Conservación y Gestión",CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+412,USC,Máster Interuniversitario en Biofabricación,CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+413,USC,Máster Interuniversitario en Biología Marina,CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+414,USC,Máster Interuniversitario en Técnicas Estadísticas,CIENCIAS,ESTADISTICA_CIENCIA_DATOS
+417,USC,Máster Universitario en Biociencias Moleculares \[L\],CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+418,USC,Máster Universitario en Ciencia y Tecnologías de Información Cuántica,CIENCIAS,FISICA
+430,USC,"Máster Universitario en Energías Renovables, Cambio Climático y Desarrollo Sostenible",CIENCIAS,MEDIO_AMBIENTE_SOSTENIBILIDAD
+437,USC,Máster Universitario en Física,CIENCIAS,FISICA
+450,USC,"Máster Universitario en Innovación en Nutrición, Seguridade y Tecnología Alimentarias",CIENCIAS,AGROALIMENTACION
+454,USC,Máster Universitario en Investigación Química y Química Industrial,CIENCIAS,QUIMICA
+460,USC,Máster Universitario en Materiales Avanzados/Advanced Materials,CIENCIAS,CIENCIA_MATERIALES
+472,USC,Máster Universitario en Química Orgánica,CIENCIAS,QUIMICA
+473,USC,Máster Universitario en Química en la Frontera con la Biología y la Ciencia de Materiales,CIENCIAS,CIENCIA_MATERIALES
+484,UVIGO,Máster Interuniversitario en Acuicultura,CIENCIAS,AGROALIMENTACION
+485,UVIGO,"Máster Interuniversitario en Biodiversidad Terrestre: Caracterización, Conservación y Gestión",CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+486,UVIGO,Máster Interuniversitario en Biología Marina,CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+487,UVIGO,Máster Interuniversitario en Biotecnología Avanzada,CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+489,UVIGO,Máster Interuniversitario en Técnicas Estadísticas,CIENCIAS,ESTADISTICA_CIENCIA_DATOS
+490,UVIGO,Máster Universitario en Biofabricación,CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+491,UVIGO,Máster Universitario en Ciencia y Tecnología Agroalimentaria y Ambiental,CIENCIAS,MEDIO_AMBIENTE_SOSTENIBILIDAD
+506,UVIGO,Máster Universitario en Investigación Química y Química Industrial,CIENCIAS,QUIMICA
+516,UVIGO,Máster Universitario en Oceanografía,CIENCIAS,MEDIO_AMBIENTE_SOSTENIBILIDAD
+532,UVIGO,Máster en Genómica y Genética,CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+547,UBU,Máster Interuniversitario en Evolución Humana,CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+553,UBU,Máster Universitario en Cultura del Vino: Enoturismo en la Cuenca del Duero,CIENCIAS,AGROALIMENTACION
+555,UBU,Máster Universitario en Electroquímica. Ciencia y Tecnología (Interuniversitario,CIENCIAS,QUIMICA
+563,UBU,Máster Universitario en Química Avanzada,CIENCIAS,QUIMICA
+571,USAL,Máster Universitario en Agrobiotecnología (Interuniversitario),CIENCIAS,AGROALIMENTACION
+573,USAL,Máster Universitario en Análisis Avanzado de Datos Multivariantes y Big Data Curso,CIENCIAS,ESTADISTICA_CIENCIA_DATOS
+575,USAL,Máster Universitario en Biología Celular y Molecular Curso,CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+577,USAL,Máster Universitario en Biología y Conservación de la Biodiversidad,CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+581,USAL,Máster Universitario en Ciencias Ambientales,CIENCIAS,MEDIO_AMBIENTE_SOSTENIBILIDAD
+582,USAL,Máster Universitario en Ciencias de la Tierra: Geología Ambiental y Aplicada,CIENCIAS,MEDIO_AMBIENTE_SOSTENIBILIDAD
+589,USAL,Máster Universitario en Enología y su Adaptación al Cambio Climático,CIENCIAS,MEDIO_AMBIENTE_SOSTENIBILIDAD
+606,USAL,Máster Universitario en Física Nuclear (Interuniversitario),CIENCIAS,FISICA
+607,USAL,Máster Universitario en Física y Matemáticas,CIENCIAS,FISICA
+608,USAL,Máster Universitario en Física y Tecnología de los Láseres (Interuniversitario),CIENCIAS,FISICA
+625,USAL,Máster Universitario en Modelización Matemática,CIENCIAS,MATEMATICAS
+633,USAL,Máster Universitario en Química Teórica y Modelización Computacional,CIENCIAS,QUIMICA
+635,USAL,Máster Universitario en Semiconductores y Tecnologías Electrónicas .,CIENCIAS,FISICA
+645,UVA,Máster Interuniversitario en Física y Tecnología de los Láseres,CIENCIAS,FISICA
+648,UVA,Máster Interuniversitario en Nanociencia y Nanotecnología Molecular Inglés,CIENCIAS,CIENCIA_MATERIALES
+649,UVA,Máster Interuniversitario en Química Sintética e Industrial,CIENCIAS,QUIMICA
+650,UVA,Máster Interuniversitario en Química Teórica y Modelización Computacional,CIENCIAS,QUIMICA
+651,UVA,Máster Interuniversitario en Semiconductores y Tecnologías Electrónicas,CIENCIAS,FISICA
+655,UVA,"Máster Universitario en Calidad, Desarrollo e Innovación de Alimentos",CIENCIAS,AGROALIMENTACION
+666,UVA,Máster Universitario en Física,CIENCIAS,FISICA
+686,UVA,Máster Universitario en Matemáticas,CIENCIAS,MATEMATICAS
+695,UVA,Máster Universitario en Técnicas Avanzadas en Química. Análisis y Control de Calidad Químicos,CIENCIAS,QUIMICA
+718,USAL,Máster Universitario en Investigación en Biotecnología y Biomedicina,CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+720,USAL,Máster Universitario en Investigación en Diversidad Botánica y Zoológica,CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+724,USAL,Máster Universitario en Riesgos Naturales,CIENCIAS,MEDIO_AMBIENTE_SOSTENIBILIDAD
+740,UPNA,"Máster Interuniversitario en Modelización e Investigación Matemática, Estadística y Computación",CIENCIAS,ESTADISTICA_CIENCIA_DATOS
+747,UPNA,Máster Universitario en Economía Circular (Internuniversitaria),CIENCIAS,MEDIO_AMBIENTE_SOSTENIBILIDAD
+760,UPNA,Máster Universitario en Investigación e Innovación en Biotecnología,CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+773,EHU,Máster Interuniversitario en Ciencia y Tecnología Cuánticas,CIENCIAS,FISICA
+774,EHU,Máster Interuniversitario en Enología Innovadora,CIENCIAS,AGROALIMENTACION
+777,EHU,"Máster Interuniversitario en Modelización e Investigación Matemática, Estadística y Computación",CIENCIAS,ESTADISTICA_CIENCIA_DATOS
+778,EHU,Máster Interuniversitario en Nuevos Materiales,CIENCIAS,CIENCIA_MATERIALES
+779,EHU,Máster Interuniversitario en Química Teórica y Modelización Computacional,CIENCIAS,QUIMICA
+782,EHU,Máster Universitario en Agrobiología Ambiental,CIENCIAS,AGROALIMENTACION
+790,EHU,"Máster Universitario en Biodiversidad, Funcionamiento y Gestión de Ecosistemas",CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+798,EHU,Máster Universitario en Contaminación y Toxicología Ambientales,CIENCIAS,MEDIO_AMBIENTE_SOSTENIBILIDAD
+847,EHU,Máster Universitario en Química Sintética e Industrial,CIENCIAS,QUIMICA
+848,EHU,Máster Universitario en Química y Polímeros,CIENCIAS,QUIMICA
+860,UCLM,M.U. en Innovación y Desarrollo de Alimentos de Calidad,CIENCIAS,AGROALIMENTACION
+861,UCLM,M.U. en Investigación Básica y Aplicada en Fauna Silvestre,CIENCIAS,BIOLOGIA_CIENCIAS_VIDA
+862,UCLM,M. Interuniversitario en Nanociencia y Nanotecnología Molecular (Interuniversitario),CIENCIAS,CIENCIA_MATERIALES
+863,UCLM,M.U. en Química,CIENCIAS,QUIMICA
+864,UCLM,M.U. en Sostenibilidad Ambiental en el Desarrollo Local y Territorial,CIENCIAS,MEDIO_AMBIENTE_SOSTENIBILIDAD
+865,UCLM,M. Interuniversitario en Física y Matemáticas - FISYMAT (Interuniversitario),CIENCIAS,FISICA
+866,UCLM,"Doble Título: M. en Profesor de ESO, Bachillerato, FP y Enseñanza de Idiomas + M. Interuniversitario en Física y Matemáticas",CIENCIAS,FISICA
+867,UCLM,M. Interuniversitario en Materiales Avanzados (Interuniversitario),CIENCIAS,CIENCIA_MATERIALES
+3,UAL,Máster en Atención temprana: prevención y promoción del desarrollo infantil,CIENCIAS_SALUD,ENFERMERIA_CUIDADOS
+8,UAL,Máster en Ciencias de la sexología — Itinerario clínica sexológica y tratamiento individual y de pareja,CIENCIAS_SALUD,SALUD_PUBLICA_EPIDEMIOLOGIA
+9,UAL,Máster en Ciencias de la sexología — Itinerario en educación y asesoramiento sexual,CIENCIAS_SALUD,SALUD_PUBLICA_EPIDEMIOLOGIA
+10,UAL,"Máster en Ciencias del sistema nervioso, neurotoxicología, neuropsicofarmacología, fisioterapia neuromusculoesquelética y neurorrehabilitación",CIENCIAS_SALUD,FISIOTERAPIA_REHABILITACION
+24,UAL,Máster en Fisioterapia y Diversidad Funcional,CIENCIAS_SALUD,FISIOTERAPIA_REHABILITACION
+38,UAL,Máster en Investigación en ciencias de la enfermería,CIENCIAS_SALUD,ENFERMERIA_CUIDADOS
+40,UAL,Máster en Investigación en medicina y ciencia de la salud,CIENCIAS_SALUD,MEDICINA_CLINICA
+50,UAL,Máster en Psicología Educativa (MIPE): prevención e intervención psicoeducativa en contextos de desarrollo,CIENCIAS_SALUD,MEDICINA_CLINICA
+51,UAL,Máster en Psicología General Sanitaria,CIENCIAS_SALUD,MEDICINA_CLINICA
+53,UAL,Máster en Salud Global,CIENCIAS_SALUD,SALUD_PUBLICA_EPIDEMIOLOGIA
+84,UCA,Máster en Fisioterapia Neurológica,CIENCIAS_SALUD,FISIOTERAPIA_REHABILITACION
+90,UCA,Máster en Humanización y Ética de la Salud,CIENCIAS_SALUD,SALUD_PUBLICA_EPIDEMIOLOGIA
+99,UCA,Máster en Iniciación en Investigación en Salud Mental,CIENCIAS_SALUD,SALUD_PUBLICA_EPIDEMIOLOGIA
+101,UCA,Máster en Investigación Enfermera y Práctica Profesional Avanzada,CIENCIAS_SALUD,ENFERMERIA_CUIDADOS
+125,UCA,Máster en Psicología Educativa (MIPE): prevención e intervención psicoeducativa en contextos de desarrollo,CIENCIAS_SALUD,MEDICINA_CLINICA
+126,UCA,Máster en Psicología General Sanitaria,CIENCIAS_SALUD,MEDICINA_CLINICA
+131,UCO,"Master en Neuropedagogía, Creatividad Y Gestión De La Capacidad Y El Talento. Aplicaciones Educativas )",CIENCIAS_SALUD,MEDICINA_CLINICA
+186,UCO,Máster en Investigación Biomédica Traslacional,CIENCIAS_SALUD,MEDICINA_CLINICA
+192,UCO,Máster en Investigación en Ciencias de la Salud,CIENCIAS_SALUD,MEDICINA_CLINICA
+195,UCO,Máster en Medicina Deportiva Equina,CIENCIAS_SALUD,SALUD_PUBLICA_EPIDEMIOLOGIA
+196,UCO,Máster en Neuropsicología del Desarrollo y Atención Temprana,CIENCIAS_SALUD,MEDICINA_CLINICA
+197,UCO,Máster en Nutrición Humana,CIENCIAS_SALUD,NUTRICION_DIETETICA
+222,UCO,Máster en Psicología Aplicada a la Educación y el Bienestar Social,CIENCIAS_SALUD,PSICOLOGIA_CLINICA
+223,UCO,Máster en Psicología General Sanitaria,CIENCIAS_SALUD,MEDICINA_CLINICA
+224,UCO,Máster en Psicología General Sanitaria (Acceso Específico),CIENCIAS_SALUD,MEDICINA_CLINICA
+228,UCO,Máster en Salud Pública Veterinaria,CIENCIAS_SALUD,SALUD_PUBLICA_EPIDEMIOLOGIA
+251,UNICAN,Máster Universitario de Investigación Traslacional en Fisioterapia (MUITF),CIENCIAS_SALUD,FISIOTERAPIA_REHABILITACION
+254,UNICAN,Máster Universitario en Aspectos Clínicos y Básicos del Dolor,CIENCIAS_SALUD,MEDICINA_CLINICA
+255,UNICAN,Máster Universitario en Avances en Neurorrehabilitación de las Funciones Comunicativas y Motoras,CIENCIAS_SALUD,FISIOTERAPIA_REHABILITACION
+256,UNICAN,Máster Universitario en Biología Molecular y Biomedicina,CIENCIAS_SALUD,MEDICINA_CLINICA
+266,UNICAN,Máster Universitario en Fisioterapia del Deporte y Readaptación a la Actividad Física,CIENCIAS_SALUD,FISIOTERAPIA_REHABILITACION
+279,UNICAN,Máster Universitario en Iniciación a la Investigación en Salud Mental,CIENCIAS_SALUD,SALUD_PUBLICA_EPIDEMIOLOGIA
+282,UNICAN,Máster Universitario en Investigación en Cuidados de Salud,CIENCIAS_SALUD,ENFERMERIA_CUIDADOS
+297,UNIOVI,Máster Universitario en Análisis y Gestión de Emergencia y Desastre,CIENCIAS_SALUD,SALUD_PUBLICA_EPIDEMIOLOGIA
+298,UNIOVI,Máster Universitario en Biología y Tecnología de la Reproducción,CIENCIAS_SALUD,MEDICINA_CLINICA
+299,UNIOVI,Máster Universitario en Biomedicina y Oncología Molecular,CIENCIAS_SALUD,MEDICINA_CLINICA
+310,UNIOVI,Máster Universitario en Enfermería de Urgencias y Cuidados Críticos,CIENCIAS_SALUD,ENFERMERIA_CUIDADOS
+333,UNIOVI,Máster Universitario en Investigación en Neurociencias,CIENCIAS_SALUD,MEDICINA_CLINICA
+337,UNIOVI,Máster Universitario en Ortodoncia y Ortopedia Dentofacial,CIENCIAS_SALUD,MEDICINA_CLINICA
+341,UNIOVI,Máster Universitario en Psicología General Sanitaria,CIENCIAS_SALUD,MEDICINA_CLINICA
+365,UDC,Máster Interuniversitario en Gerontología,CIENCIAS_SALUD,ENFERMERIA_CUIDADOS
+373,UDC,Máster Interuniversitario en Neurociencia,CIENCIAS_SALUD,MEDICINA_CLINICA
+377,UDC,Máster Universitario en Asistencia e Investigación Sanitaria,CIENCIAS_SALUD,MEDICINA_CLINICA
+383,UDC,Máster Universitario en Cronicidad y Nuevos Modelos de Atención Sociosanitario,CIENCIAS_SALUD,ENFERMERIA_CUIDADOS
+409,USC,Máster InterUniversitario en Genómica y Genética,CIENCIAS_SALUD,MEDICINA_CLINICA
+416,USC,"Máster Universitario en Atención Sanitaria, Gestión e Cuidados",CIENCIAS_SALUD,ENFERMERIA_CUIDADOS
+420,USC,"Máster Universitario en Condicionantes Genéticos, Nutricionales y Ambientales del Crecimiento y Desarrollo NUTRENVIGEN G+D Factors",CIENCIAS_SALUD,NUTRICION_DIETETICA
+438,USC,Máster Universitario en Gerontología (3ª edición),CIENCIAS_SALUD,ENFERMERIA_CUIDADOS
+453,USC,Máster Universitario en Investigación Biomédica,CIENCIAS_SALUD,MEDICINA_CLINICA
+457,USC,Máster Universitario en Investigación y Desarrollo de Medicamentos,CIENCIAS_SALUD,FARMACIA_FARMACOLOGIA
+461,USC,Máster Universitario en Neurociencia,CIENCIAS_SALUD,MEDICINA_CLINICA
+462,USC,Máster Universitario en Optometría - Híbrida,CIENCIAS_SALUD,MEDICINA_CLINICA
+468,USC,Máster Universitario en Psicogerontología,CIENCIAS_SALUD,ENFERMERIA_CUIDADOS
+470,USC,Máster Universitario en Psicología General Sanitaria,CIENCIAS_SALUD,MEDICINA_CLINICA
+474,USC,Máster Universitario en Salud Pública,CIENCIAS_SALUD,SALUD_PUBLICA_EPIDEMIOLOGIA
+496,UVIGO,Máster Universitario en Ejercicio Terapéutico en Fisioterapia,CIENCIAS_SALUD,FISIOTERAPIA_REHABILITACION
+514,UVIGO,Máster Universitario en Neurociencia,CIENCIAS_SALUD,MEDICINA_CLINICA
+515,UVIGO,Máster Universitario en Nutrición,CIENCIAS_SALUD,NUTRICION_DIETETICA
+564,UBU,Máster Universitario en Seguridad y Biotecnología Alimentarias,CIENCIAS_SALUD,NUTRICION_DIETETICA
+565,UBU,Máster Universitario en Terapia de la Mano (Internacional) (Español y portugués),CIENCIAS_SALUD,FISIOTERAPIA_REHABILITACION
+570,USAL,Máster LIFELINE -bienestar a lo largo de la vida y envejecimiento saludable-,CIENCIAS_SALUD,ENFERMERIA_CUIDADOS
+576,USAL,Máster Universitario en Biología y Clínica del Cáncer,CIENCIAS_SALUD,MEDICINA_CLINICA
+588,USAL,Máster Universitario en Enfermedades Tropicales,CIENCIAS_SALUD,SALUD_PUBLICA_EPIDEMIOLOGIA
+603,USAL,Máster Universitario en Evaluación y Desarrollo de Medicamentos,CIENCIAS_SALUD,FARMACIA_FARMACOLOGIA
+605,USAL,Máster Universitario en Fisiopatología y Farmacología Celular y Molecular,CIENCIAS_SALUD,FARMACIA_FARMACOLOGIA
+616,USAL,Máster Universitario en Intervención a Personas con Enfermedad de Alzheimer,CIENCIAS_SALUD,ENFERMERIA_CUIDADOS
+627,USAL,Máster Universitario en Neurociencias,CIENCIAS_SALUD,MEDICINA_CLINICA
+628,USAL,Máster Universitario en Neuropsicología,CIENCIAS_SALUD,MEDICINA_CLINICA
+629,USAL,Máster Universitario en Odontología Restauradora Integral,CIENCIAS_SALUD,MEDICINA_CLINICA
+631,USAL,Máster Universitario en Psicogerontología,CIENCIAS_SALUD,ENFERMERIA_CUIDADOS
+632,USAL,Máster Universitario en Psicología General Sanitaria,CIENCIAS_SALUD,MEDICINA_CLINICA
+641,USAL,Máster Universitario en Trastornos de la Comunicación: Neurociencia de la Audición y Lenguaje,CIENCIAS_SALUD,MEDICINA_CLINICA
+647,UVA,Máster Interuniversitario en Investigación en Ciencias de la Visión,CIENCIAS_SALUD,MEDICINA_CLINICA
+681,UVA,Máster Universitario en Investigación Biomédica y Terapias Avanzadas,CIENCIAS_SALUD,MEDICINA_CLINICA
+690,UVA,Máster Universitario en Rehabilitación Visual Semipresencial,CIENCIAS_SALUD,FISIOTERAPIA_REHABILITACION
+693,UVA,Máster Universitario en Subespecialidades Oftalmológicas,CIENCIAS_SALUD,MEDICINA_CLINICA
+706,USAL,Máster Universitario en Enfermería en Cuidados Críticos y Urgencias,CIENCIAS_SALUD,ENFERMERIA_CUIDADOS
+716,USAL,Máster Universitario en Innovación en Ciencias Biomédicas y de la Salud (presencial),CIENCIAS_SALUD,MEDICINA_CLINICA
+761,UPNA,Máster Universitario en Investigación en Ciencias de la Salud,CIENCIAS_SALUD,MEDICINA_CLINICA
+762,UPNA,Máster Universitario en Investigación en Nutrición y Alimentación Personalizada,CIENCIAS_SALUD,NUTRICION_DIETETICA
+766,UPNA,Máster Universitario en Psicología General Sanitaria,CIENCIAS_SALUD,MEDICINA_CLINICA
+767,UPNA,Máster Universitario en Salud Pública,CIENCIAS_SALUD,SALUD_PUBLICA_EPIDEMIOLOGIA
+771,EHU,Máster Interuniversitario en Biología Molecular y Biomedicina,CIENCIAS_SALUD,MEDICINA_CLINICA
+775,EHU,Máster Interuniversitario en Envejecimiento Saludable y Calidad de Vida,CIENCIAS_SALUD,ENFERMERIA_CUIDADOS
+784,EHU,Máster Universitario en Análisis Forense,CIENCIAS_SALUD,MEDICINA_CLINICA
+791,EHU,Máster Universitario en Calidad y Seguridad Alimentaria,CIENCIAS_SALUD,NUTRICION_DIETETICA
+810,EHU,"Máster Universitario en Farmacología. Desarrollo, Evaluación y Utilización Racional de Medicamentos",CIENCIAS_SALUD,FARMACIA_FARMACOLOGIA
+829,EHU,Máster Universitario en Investigación Biomédica,CIENCIAS_SALUD,MEDICINA_CLINICA
+836,EHU,Máster Universitario en Microbiología y Salud,CIENCIAS_SALUD,MEDICINA_CLINICA
+839,EHU,Máster Universitario en Neurociencias,CIENCIAS_SALUD,MEDICINA_CLINICA
+844,EHU,Máster Universitario en Psicología General Sanitaria,CIENCIAS_SALUD,MEDICINA_CLINICA
+849,EHU,Máster Universitario en Salud Pública,CIENCIAS_SALUD,SALUD_PUBLICA_EPIDEMIOLOGIA
+868,UCLM,M.U. en Biomedicina Experimental,CIENCIAS_SALUD,MEDICINA_CLINICA
+869,UCLM,M.U. en Investigación Sociosanitaria,CIENCIAS_SALUD,ENFERMERIA_CUIDADOS
+870,UCLM,M.U. en Terapia Ocupacional en Salud Mental,CIENCIAS_SALUD,FISIOTERAPIA_REHABILITACION
+871,UCLM,M.U. en Investigación en Psicología Aplicada,CIENCIAS_SALUD,PSICOLOGIA_CLINICA
+872,UCLM,M.U. en Fisioterapia Neurológica,CIENCIAS_SALUD,FISIOTERAPIA_REHABILITACION
+873,UCLM,M.U. en Cuidados de Enfermería de Larga Duración,CIENCIAS_SALUD,ENFERMERIA_CUIDADOS
+874,UCLM,M.U. en Psicología General Sanitaria,CIENCIAS_SALUD,MEDICINA_CLINICA
+875,UCLM,M.U. en Fisioterapia en Disfunciones del Suelo Pélvico,CIENCIAS_SALUD,FISIOTERAPIA_REHABILITACION
+1,UAL,Máster en Abogacía y Procura,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+2,UAL,Máster en Análisis histórico del Mundo Actual,CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+4,UAL,Máster en Auditoría de Cuentas,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+11,UAL,Máster en Comunicación Social,CIENCIAS_SOCIALES_JURIDICAS,COMUNICACION_PERIODISMO
+12,UAL,Máster en Contabilidad y Finanzas Corporativas,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+13,UAL,Máster en Derecho Digital,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+14,UAL,Máster en Derecho y Administración Local,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+15,UAL,Máster en Desarrollo y codesarrollo local sostenible,CIENCIAS_SOCIALES_JURIDICAS,RELACIONES_INTERNACIONALES
+16,UAL,Máster en Dirección y Economía de la Empresa,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+18,UAL,Máster en Educación Especial,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+25,UAL,Máster en Gestión Internacional de la Empresa e Idiomas,CIENCIAS_SOCIALES_JURIDICAS,RELACIONES_INTERNACIONALES
+26,UAL,Máster en Gestión de la Actividad Agroalimentaria,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+27,UAL,Máster en Gestión de la Actividad Agroalimentaria — Dual,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+35,UAL,Máster en Intervención en convivencia escolar,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+36,UAL,Máster en Investigación e innovación en ciencias de la actividad física y deporte,CIENCIAS_SOCIALES_JURIDICAS,CIENCIAS_DEPORTE_EF
+37,UAL,Máster en Investigación e intervención comunitaria para la transformación y la inclusión social,CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+39,UAL,Máster en Investigación en ciencias del comportamiento,CIENCIAS_SOCIALES_JURIDICAS,PSICOLOGIA
+41,UAL,Máster en Investigación y evaluación didáctica en el aula para el desarrollo del profesional docente,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+43,UAL,Máster en Logística y Gestión de Operaciones,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+44,UAL,Máster en Logística y Gestión de Operaciones — Logística Internacional,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+46,UAL,"Máster en Migraciones, mediación y grupos vulnerables",CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+47,UAL,Máster en Políticas y prácticas de innovación educativa,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+49,UAL,"Máster en Profesorado en ESO, Bachillerato, FP o Enseñanza de Idiomas (varias especialidades y dobles itinerarios)",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+57,UCA,Máster en Abogacía y Procura,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+58,UCA,Máster en Actividad Física y Salud,CIENCIAS_SOCIALES_JURIDICAS,CIENCIAS_DEPORTE_EF
+61,UCA,Máster en Análisis histórico del Mundo Actual,CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+67,UCA,Máster en Comunicación Internacional,CIENCIAS_SOCIALES_JURIDICAS,COMUNICACION_PERIODISMO
+69,UCA,Máster en Contabilidad y Auditoría,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+70,UCA,"Máster en Creación de Empresas, Nuevos Negocios y Proyectos Innovadores (MASTERUP)",CIENCIAS_SOCIALES_JURIDICAS,ADE_GESTION_EMPRESARIAL
+71,UCA,"Máster en Cultura de Paz, Conflictos, Educación y Derechos Humanos",CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+72,UCA,Máster en Derecho Digital,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+73,UCA,Máster en Dirección Estratégica e Innovación en Comunicación,CIENCIAS_SOCIALES_JURIDICAS,ADE_GESTION_EMPRESARIAL
+74,UCA,Máster en Dirección Turística,CIENCIAS_SOCIALES_JURIDICAS,TURISMO_HOSTELERIA
+75,UCA,Máster en Dirección de Empresas,CIENCIAS_SOCIALES_JURIDICAS,ADE_GESTION_EMPRESARIAL
+76,UCA,Máster en Dirección de Marketing Digital y Social,CIENCIAS_SOCIALES_JURIDICAS,MARKETING_PUBLICIDAD
+77,UCA,Máster en Dirección de Recursos Humanos,CIENCIAS_SOCIALES_JURIDICAS,RRHH_ORGANIZACION
+78,UCA,Máster en Economía y Desarrollo Territorial,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+82,UCA,"Máster en Estudios de Género, Identidades y Ciudadanía",CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+83,UCA,Máster en Evaluación e Investigación en Organizaciones y Contextos de Aprendizaje (MEVINAP),CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+85,UCA,Máster en Gestión Portuaria y Logística,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+86,UCA,Máster en Gestión de la Actividad Agroalimentaria,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+87,UCA,Máster en Gestión de la Actividad Agroalimentaria — Dual,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+88,UCA,Máster en Gestión y Administración Pública,CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+100,UCA,Máster en Investigación Educativa para el Desarrollo Profesional del Docente,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+102,UCA,Máster en Investigación e intervención comunitaria para la transformación y la inclusión social,CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+106,UCA,Máster en Logística y Gestión de Operaciones,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+108,UCA,Máster en Logística y Gestión de Operaciones — Logística de Terminales Ferroportuarias,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+110,UCA,Máster en Mediación,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+111,UCA,"Máster en Migraciones, Relaciones Internacionales y Migraciones",CIENCIAS_SOCIALES_JURIDICAS,RELACIONES_INTERNACIONALES
+117,UCA,Máster en Políticas y prácticas de innovación educativa,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+121,UCA,"Máster en Profesorado en ESO, Bachillerato, FP o Enseñanza de Idiomas",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+122,UCA,Máster en Protección Jurídico-Social de Personas y Colectivos Vulnerables,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+123,UCA,Máster en Protección Jurídico-Social de Personas y Colectivos Vulnerables,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+124,UCA,Máster en Protección Jurídico-Social de Personas y Colectivos Vulnerables,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+132,UCO,Máster en Enseñanza Bilingüe Y Aprendizaje Integrado De Contenidos Y Lenguas Extranjeras (A Distancia Y En Inglés),CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+133,UCO,"Máster Doble De Profesorado En Eso, Bachillerato,F.P. O Enseñanza Idiomas + Tecnologías Avanzadas De Materiales Para La Construcción Sostenible",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+136,UCO,Máster en Abogacía y Procura,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+137,UCO,Máster en Administración de Empresas (MBA),CIENCIAS_SOCIALES_JURIDICAS,ADE_GESTION_EMPRESARIAL
+140,UCO,Máster en Asesoría Jurídica de Empresas,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+141,UCO,Máster en Asesoría Jurídica de Empresas + Abogacía y Procura,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+146,UCO,Máster en Comercio Exterior e Internacionalización de Empresas,CIENCIAS_SOCIALES_JURIDICAS,RELACIONES_INTERNACIONALES
+147,UCO,"Máster en Cultura de Paz, Conflictos, Educación y Derechos Humanos",CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+148,UCO,Máster en Derecho Digital,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+149,UCO,Máster en Educación Ambiental para la Sostenibilidad,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+150,UCO,Máster en Educación Inclusiva,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+152,UCO,"Máster en Empleo, Estrategias y Gestión de Servicios y Políticas Territoriales de Empleo",CIENCIAS_SOCIALES_JURIDICAS,RRHH_ORGANIZACION
+153,UCO,"Máster en Empleo, Estrategias y Gestión de Servicios y Políticas Territoriales de Empleo",CIENCIAS_SOCIALES_JURIDICAS,RRHH_ORGANIZACION
+158,UCO,Máster en Estrategias Para El Desarrollo Rural Y Territorial,CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+163,UCO,Máster en Gestión Cultural: Investigación Y Ejercicio Profesional Avanzados,CIENCIAS_SOCIALES_JURIDICAS,MARKETING_PUBLICIDAD
+187,UCO,Máster en Investigación e Innovación Pedagógica (Educación Infantil),CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+188,UCO,Máster en Investigación e Innovación Pedagógica (Educación Primaria),CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+189,UCO,Máster en Investigación e Innovación Pedagógica (Educación Social),CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+190,UCO,Máster en Investigación e Innovación Pedagógica (Psicopedagogía),CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+191,UCO,Máster en Investigación e Innovación en Educación Física,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+194,UCO,Máster en Logística y Gestión de Operaciones,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+202,UCO,"Máster en Profesorado en ESO, Bachillerato, FP o Enseñanza de Idiomas (Esp: Lengua Extranjera - Inglés) + Estudios Ingleses Avanzados",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+203,UCO,"Máster en Profesorado en ESO, Bachillerato, FP o Enseñanza de Idiomas. (Esp: Biología Y Geología)",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+204,UCO,"Máster en Profesorado en ESO, Bachillerato, FP o Enseñanza de Idiomas. (Esp: Dibujo, Imagen Y Artes Plasticas",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+205,UCO,"Máster en Profesorado en ESO, Bachillerato, FP o Enseñanza de Idiomas. (Esp: : Ciencias Sociales, Geografía E Historia) + Español: Lengua, Literatura, Historia O Enseñanza (Itinerario: Historia)",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+206,UCO,"Máster en Profesorado en ESO, Bachillerato, FP o Enseñanza de Idiomas. (Esp: Ciencias Sociales, Geografía E Historia)",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+207,UCO,"Máster en Profesorado en ESO, Bachillerato, FP o Enseñanza de Idiomas. (Esp: Dibujo, Imagen Y Artes Plásticas) + Representación Y Diseño En Ingeniería Y Arquitectura",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+208,UCO,"Máster en Profesorado en ESO, Bachillerato, FP o Enseñanza de Idiomas. (Esp: Economia, Empresa Y Comercio)",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+209,UCO,"Máster en Profesorado en ESO, Bachillerato, FP o Enseñanza de Idiomas. (Esp: Física Y Química)",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+210,UCO,"Máster en Profesorado en ESO, Bachillerato, FP o Enseñanza de Idiomas. (Esp: Física Y Química) + Química Aplicada",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+211,UCO,"Máster en Profesorado en ESO, Bachillerato, FP o Enseñanza de Idiomas. (Esp: Lengua Castellana Y Literatura)",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+212,UCO,"Máster en Profesorado en ESO, Bachillerato, FP o Enseñanza de Idiomas. (Esp: Lengua Castellana Y Literatura) + Español: Lengua, Literatura, Historia O Enseñanza (Itinerario: Literatura Hispánica",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+213,UCO,"Máster en Profesorado en ESO, Bachillerato, FP o Enseñanza de Idiomas. (Esp: Lengua Castellana Y Literatura) + Español: Lengua, Literatura, Historia O Enseñanza (Itinerario: Meele)",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+214,UCO,"Máster en Profesorado en ESO, Bachillerato, FP o Enseñanza de Idiomas. (Esp: Lengua Extranjera - Inglés)",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+215,UCO,"Máster en Profesorado en ESO, Bachillerato, FP o Enseñanza de Idiomas. (Esp: Matemáticas E Informática)",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+216,UCO,"Máster en Profesorado en ESO, Bachillerato, FP o Enseñanza de Idiomas. (Esp: Musica)",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+217,UCO,"Máster en Profesorado en ESO, Bachillerato, FP o Enseñanza de Idiomas. (Esp: Orientacion Educativa)",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+218,UCO,"Máster en Profesorado en ESO, Bachillerato, FP o Enseñanza de Idiomas. (Esp: Tecnologia Y Procesos Industriales)",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+219,UCO,"Máster en Profesorado en ESO, Bachillerato, FP o Enseñanza de Idiomas.(Esp: Educación Física)",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+220,UCO,"Máster en Profesorado en ESO, Bachillerato, FP o Enseñanza de Idiomas.(Esp: Lengua Castellana Y Literatura) + Español: Lengua, Literatura, Historia O Enseñanza (Itinerario: Lengua-Lingüística)",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+229,UCO,"Máster en Supervisión, Evaluación y Dirección de Centros y Programas Educativos",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+237,UGR,Máster en Altos Estudios Internacionales Y Europeos,CIENCIAS_SOCIALES_JURIDICAS,RELACIONES_INTERNACIONALES
+247,UAL,Máster Universitario en Dirección y Planificación del Turismo,CIENCIAS_SOCIALES_JURIDICAS,TURISMO_HOSTELERIA
+248,UNICAN,Máster Universitario en Dirección de Empresas (MBA),CIENCIAS_SOCIALES_JURIDICAS,ADE_GESTION_EMPRESARIAL
+252,UNICAN,Máster Universitario en Acceso a la Abogacía y la Procura,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+253,UNICAN,Máster Universitario en Aprendizaje y Enseñanza de Segundas Lenguas/Second Language Learning and Teaching,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+260,UNICAN,Máster Universitario en Derechos Humanos y Mecanismos de Protección Nacional e Internacional,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+261,UNICAN,Máster Universitario en Dirección de Empresas (MBA),CIENCIAS_SOCIALES_JURIDICAS,ADE_GESTION_EMPRESARIAL
+262,UNICAN,Máster Universitario en Dirección de Marketing,CIENCIAS_SOCIALES_JURIDICAS,MARKETING_PUBLICIDAD
+263,UNICAN,Máster Universitario en Economía: Instrumentos del Análisis Económico,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+264,UNICAN,Máster Universitario en Empresa y Tecnologías de la Información,CIENCIAS_SOCIALES_JURIDICAS,ADE_GESTION_EMPRESARIAL
+267,UNICAN,Máster Universitario en Formación del Profesorado de Educación Secundaria,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+281,UNICAN,Máster Universitario en Investigación e Innovación en Contextos Educativos,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+292,UNIOVI,Máster Interuniversitario en Ciencias Actuariales y Financieras,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+293,UNIOVI,Máster Universitario en Abogacía - Máster Universitario en Abogacía y Procura,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+294,UNIOVI,Máster Universitario en Administración y Dirección de Empresas,CIENCIAS_SOCIALES_JURIDICAS,ADE_GESTION_EMPRESARIAL
+296,UNIOVI,Máster Universitario en Análisis de Datos para la Inteligencia de Negocios,CIENCIAS_SOCIALES_JURIDICAS,ADE_GESTION_EMPRESARIAL
+308,UNIOVI,Máster Universitario en Dirección y Planificación del Turismo,CIENCIAS_SOCIALES_JURIDICAS,TURISMO_HOSTELERIA
+309,UNIOVI,Máster Universitario en Economía: Instrumentos del Análisis Económico,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+311,UNIOVI,Máster Universitario en Enseñanza Integrada de Lengua Inglesa y Contenidos: Educación Infantil y Primaria,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+315,UNIOVI,"Máster Universitario en Formación del Profesorado de Educación Secundaria Obligatoria, Bachillerato y Formación Profesional",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+331,UNIOVI,Máster Universitario en Intervención e Investigación Socioeducativa,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+332,UNIOVI,Máster Universitario en Investigación e Innovación en Educación Infantil y Primaria,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+340,UNIOVI,Máster Universitario en Protección Jurídica de las Personas y los Grupos Vulnerables,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+346,UNIOVI,Máster Universitario en Sistemas de Información y Análisis Contable,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+357,UDC,"Máster Interuniversitario en Ciencias del Ejercicio, Preparación Física y Readaptación Deportiva",CIENCIAS_SOCIALES_JURIDICAS,CIENCIAS_DEPORTE_EF
+360,UDC,Máster Interuniversitario en Economía,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+361,UDC,Máster Interuniversitario en Economía Circular,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+362,UDC,"Máster Interuniversitario en Estudios Avanzados sobre el Lenguaje, la Comunicación y sus Patologías",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+370,UDC,Máster Interuniversitario en Investigación e Innovación en Didácticas Específicas para Educación Infantil y Primaria,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+371,UDC,"Máster Interuniversitario en Investigación en Actividad Física, Deporte y Salud",CIENCIAS_SOCIALES_JURIDICAS,CIENCIAS_DEPORTE_EF
+378,UDC,Máster Universitario en Banca e Finanzas,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+382,UDC,Máster Universitario en Contabilidad Superior y Auditoría de Cuentas,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+384,UDC,Máster Universitario en Derecho Digital y de la Inteligencia Artificial,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+386,UDC,Máster Universitario en Dirección y Administración de Empresas,CIENCIAS_SOCIALES_JURIDICAS,ADE_GESTION_EMPRESARIAL
+391,UDC,Máster Universitario en Gestión y Dirección Laboral,CIENCIAS_SOCIALES_JURIDICAS,RRHH_ORGANIZACION
+397,UDC,Máster Universitario en Métodos Avanzados de Investigación e Innovación en el Análisis Social,CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+400,UDC,Máster Universitario en Planificación y Gestión de Destinos y Productos Turísticos,CIENCIAS_SOCIALES_JURIDICAS,TURISMO_HOSTELERIA
+401,UDC,Máster Universitario en Políticas Sociales e Intervención Sociocomunitaria,CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+402,UDC,Máster Universitario en Prevención de Riesgos Laborales y Riesgos Comunes,CIENCIAS_SOCIALES_JURIDICAS,RRHH_ORGANIZACION
+403,UDC,Máster Universitario en Producción Periodística y Audiovisual,CIENCIAS_SOCIALES_JURIDICAS,COMUNICACION_PERIODISMO
+404,UDC,Máster Universitario en Psicología Aplicada,CIENCIAS_SOCIALES_JURIDICAS,PSICOLOGIA
+405,UDC,Máster Universitario en Psicopedagogía,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+421,USC,Máster Universitario en Derecho Transnacional de la Empresa y de las Tecnologías Digitales,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+423,USC,Máster Universitario en Desarrollo Económico e Innovación (3ªed),CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+425,USC,Máster Universitario en Dirección de Empresas (2ªed),CIENCIAS_SOCIALES_JURIDICAS,ADE_GESTION_EMPRESARIAL
+427,USC,Máster Universitario en Dirección y Gestión Contable y Financiera,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+428,USC,Máster Universitario en Economía Circular,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+429,USC,Máster Universitario en Economía,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+433,USC,Máster Universitario en Estudios Internacionales,CIENCIAS_SOCIALES_JURIDICAS,RELACIONES_INTERNACIONALES
+441,USC,Máster Universitario en Gestión y Dirección Laboral,CIENCIAS_SOCIALES_JURIDICAS,RRHH_ORGANIZACION
+442,USC,Máster Universitario en Gobierno Local y Políticas Públicas Innovadoras,CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+445,USC,"Máster Universitario en Igualdad, Género y Educación",CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+455,USC,Máster Universitario en Investigación e Innovación en Didácticas Específicas para Educación Infantil y Primaria,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+456,USC,"Máster Universitario en Investigación en Educación, Diversidad Cultural y Desarrollo Comunitario",CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+464,USC,Máster Universitario en Periodismo y Comunicación Multimedia,CIENCIAS_SOCIALES_JURIDICAS,COMUNICACION_PERIODISMO
+465,USC,Máster Universitario en Planificación e Xestión Territorial,CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+467,USC,Máster Universitario en Procesos de Formación,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+469,USC,Máster Universitario en Psicología,CIENCIAS_SOCIALES_JURIDICAS,PSICOLOGIA
+471,USC,Máster Universitario en Psicología del Trabajo y las Organizaciones y Psicología Jurídica-Forense,CIENCIAS_SOCIALES_JURIDICAS,PSICOLOGIA
+478,USC,Máster Universitario en Tecnologías en Marketing y Comunicación Política,CIENCIAS_SOCIALES_JURIDICAS,COMUNICACION_PERIODISMO
+479,USC,Máster Universitario en Turismo Urbano y Gestión de Empresas Turísticas,CIENCIAS_SOCIALES_JURIDICAS,TURISMO_HOSTELERIA
+481,UVIGO,Maestría en Gestión Pública y Liderazgo Institucional,CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+482,UVIGO,Maestría en Gestión y Dirección Laboral,CIENCIAS_SOCIALES_JURIDICAS,RRHH_ORGANIZACION
+488,UVIGO,"Máster Interuniversitario en Ciencias del Ejercicio, Preparación Física y Rehabilitación Deportiva",CIENCIAS_SOCIALES_JURIDICAS,CIENCIAS_DEPORTE_EF
+492,UVIGO,Máster Universitario en Comercio Internacional - Presencial,CIENCIAS_SOCIALES_JURIDICAS,RELACIONES_INTERNACIONALES
+494,UVIGO,Máster Universitario en Dirección Integrada de Empresas y Responsabilidad Social Corporativa,CIENCIAS_SOCIALES_JURIDICAS,ADE_GESTION_EMPRESARIAL
+495,UVIGO,Máster Universitario en Economía,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+499,UVIGO,Máster Universitario en Finanzas,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+500,UVIGO,Máster Universitario en Gestión de PEMES,CIENCIAS_SOCIALES_JURIDICAS,ADE_GESTION_EMPRESARIAL
+502,UVIGO,Máster Universitario en Gestión y Planificación del Turismo Interno y de Salud - presencial,CIENCIAS_SOCIALES_JURIDICAS,TURISMO_HOSTELERIA
+505,UVIGO,Máster Universitario en Intervención Multidisciplinar en Diversidad en Contextos Educativos,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+507,UVIGO,Máster Universitario en Investigación e Innovación en Didácticas Específicas para Educación Infantil y Primaria,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+508,UVIGO,"Máster Universitario en Investigación en Actividad Física, Deporte y Salud",CIENCIAS_SOCIALES_JURIDICAS,CIENCIAS_DEPORTE_EF
+513,UVIGO,Máster Universitario en Menores en Situaciones de Vulnerabilidad y Conflictividad Social,CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+524,UVIGO,Máster en Comunicación en Redes Sociales y Creación de Contenidos Digitales,CIENCIAS_SOCIALES_JURIDICAS,COMUNICACION_PERIODISMO
+525,UVIGO,Máster en Dificultades del Aprendizaje y Procesos Cognitivos,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+528,UVIGO,Máster en Dirección de Empresas Deportivas,CIENCIAS_SOCIALES_JURIDICAS,ADE_GESTION_EMPRESARIAL
+530,UVIGO,Máster en Economía Circular,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+541,UVIGO,Máster en Necesidades Específicas de Apoyo Educativo,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+546,UBU,Máster Interuniversitario en Cooperación Internacional para el Desarrollo,CIENCIAS_SOCIALES_JURIDICAS,RELACIONES_INTERNACIONALES
+548,UBU,Máster Interuniversitario en Investigación en Administración y Economía de la Empresa,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+550,UBU,Máster Universitario en Administración de Empresas (MBA),CIENCIAS_SOCIALES_JURIDICAS,ADE_GESTION_EMPRESARIAL
+551,UBU,Máster Universitario en Comunicación y Desarrollo Multimedia,CIENCIAS_SOCIALES_JURIDICAS,COMUNICACION_PERIODISMO
+552,UBU,Máster Universitario en Contabilidad Avanzada y Auditoría de Cuentas,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+554,UBU,Máster Universitario en Economía Circular,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+557,UBU,Máster Universitario en Información de Sostenibilidad y Aseguramiento,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+561,UBU,Máster Universitario en Investigación e Innovación Educativas,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+566,USAL,Máster Interuniversitario en Ciencia de Datos Aplicada a las Ciencias Sociales,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+567,USAL,Máster Interuniversitario en Derecho Privado Patrimonial,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+568,USAL,"Máster Interuniversitario en Estudios Avanzados sobre el Lenguaje, la Comunicación y sus Patologías",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+569,USAL,Máster Interuniversitario en Investigación en Administración y Economía de la Empresa,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+572,USAL,Máster Universitario en Antropología Aplicada: Salud y Desarrollo Comunitario,CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+574,USAL,Máster Universitario en Análisis Económico del Derecho y las Políticas Públicas,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+578,USAL,Máster Universitario en Cibercriminalidad,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+580,USAL,Máster Universitario en Ciencia Política,CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+583,USAL,Máster Universitario en Comunicación Audiovisual: Investigación e Innovación,CIENCIAS_SOCIALES_JURIDICAS,COMUNICACION_PERIODISMO
+584,USAL,Máster Universitario en Cooperación Internacional para el Desarrollo,CIENCIAS_SOCIALES_JURIDICAS,RELACIONES_INTERNACIONALES
+585,USAL,Máster Universitario en Democracia y Buen Gobierno,CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+586,USAL,Máster Universitario en Derecho Penal,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+587,USAL,Máster Universitario en Derecho del Trabajo y Relaciones Laborales,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+590,USAL,Máster Universitario en Estrategias Anticorrupción y Políticas de Integridad,CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+591,USAL,Máster Universitario en Estudios Avanzados de Educación en la Sociedad Global,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+594,USAL,Máster Universitario en Estudios Avanzados en Dificultades de Aprendizaje,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+599,USAL,Máster Universitario en Estudios Interdisciplinares de Género,CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+600,USAL,Máster Universitario en Estudios Latinoamericanos,CIENCIAS_SOCIALES_JURIDICAS,RELACIONES_INTERNACIONALES
+601,USAL,Máster Universitario en Estudios de la Unión Europea,CIENCIAS_SOCIALES_JURIDICAS,RELACIONES_INTERNACIONALES
+602,USAL,Máster Universitario en Estudios en Asia Oriental,CIENCIAS_SOCIALES_JURIDICAS,RELACIONES_INTERNACIONALES
+609,USAL,Máster Universitario en Gestión Administrativa,CIENCIAS_SOCIALES_JURIDICAS,ADE_GESTION_EMPRESARIAL
+615,USAL,Máster Universitario en Intervención Social y Educativa con Infancia y Adolescencia,CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+618,USAL,Máster Universitario en Investigación en Discapacidad,CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+620,USAL,"Máster Universitario en Las TIC en Educación: Análisis y Diseño de Procesos, Recursos y Prácticas Formativas",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+634,USAL,Máster Universitario en Seguridad y Función Policial,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+636,USAL,Máster Universitario en Servicios Públicos y Políticas Sociales,CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+638,USAL,Máster Universitario en Sistemas de Información Digital,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+642,UVA,Máster Interuniversitario en Cooperación Internacional para el Desarrollo Semipresencial,CIENCIAS_SOCIALES_JURIDICAS,RELACIONES_INTERNACIONALES
+646,UVA,Máster Interuniversitario en Investigación en Administración y Economía de la Empresa (Se imparte en Salamanca),CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+653,UVA,Máster Universitario en Administración de Empresas (MBA),CIENCIAS_SOCIALES_JURIDICAS,ADE_GESTION_EMPRESARIAL
+656,UVA,"Máster Universitario en Cine, comunicación e Industria Audiovisual",CIENCIAS_SOCIALES_JURIDICAS,COMUNICACION_PERIODISMO
+657,UVA,Máster Universitario en Comercio Exterior,CIENCIAS_SOCIALES_JURIDICAS,RELACIONES_INTERNACIONALES
+658,UVA,Máster Universitario en Comunicación con Fines Sociales: Estrategias y Campañas,CIENCIAS_SOCIALES_JURIDICAS,COMUNICACION_PERIODISMO
+659,UVA,Máster Universitario en Contabilidad y Gestión Financiera,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+661,UVA,Máster Universitario en Economía de la Cultura y Gestión Cultural,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+665,UVA,Máster Universitario en Formación e Intervención sociocomunitaria Semipresencial,CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+680,UVA,Máster Universitario en Investigación Aplicada a la Educación Semipresencial,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+682,UVA,Máster Universitario en Investigación e Innovación Educativa Semipresencial,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+688,UVA,Máster Universitario en Periodismo Digital: Innovación e Investigación Semipresencial,CIENCIAS_SOCIALES_JURIDICAS,COMUNICACION_PERIODISMO
+689,UVA,Máster Universitario en Psicopedagogía,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+691,UVA,Máster Universitario en Relaciones Internacionales y Estudios Asiáticos,CIENCIAS_SOCIALES_JURIDICAS,RELACIONES_INTERNACIONALES
+692,UVA,Máster Universitario en Relaciones Laborales y Empresa,CIENCIAS_SOCIALES_JURIDICAS,RRHH_ORGANIZACION
+697,USAL,Máster Interuniversitario en Investigación en Psicología y Ciencias de la Educación,CIENCIAS_SOCIALES_JURIDICAS,PSICOLOGIA
+698,USAL,Máster Universitario Europeo en Dirección de Empresas (European Master in Business Studies EMBS),CIENCIAS_SOCIALES_JURIDICAS,ADE_GESTION_EMPRESARIAL
+699,USAL,"Máster Universitario Europeo en derecho, datos e inteligencia artificial (European Master in Law, Data and Artificial Intelligence - EMILDAI). Título conjunto internacional",CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+700,USAL,"Máster Universitario Europeo en derecho, datos e inteligencia artificial (European Master in Law, Data and Artificial Intelligence - EMILDAI). Título conjunto internacional",CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+701,USAL,Máster Universitario Internacional en Producción y Consumo Responsable,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+702,USAL,Máster Universitario en Ciencias Actuariales y Financieras por la Universidad de León y la Universidad de Oviedo,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+703,USAL,Máster Universitario en Cooperación Internacional para Desarrollo (interuniversitario),CIENCIAS_SOCIALES_JURIDICAS,RELACIONES_INTERNACIONALES
+705,USAL,Máster Universitario en Derecho de la Ciberseguridad y Entorno Digital (presencial),CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+707,USAL,Máster Universitario en Entrenamiento y Rendimiento Deportivo,CIENCIAS_SOCIALES_JURIDICAS,CIENCIAS_DEPORTE_EF
+709,USAL,Máster Universitario en Gestión de Personal y Práctica Laboral,CIENCIAS_SOCIALES_JURIDICAS,RRHH_ORGANIZACION
+710,USAL,Máster Universitario en Gestión de Prevención de Riesgos Laborales,CIENCIAS_SOCIALES_JURIDICAS,RRHH_ORGANIZACION
+717,USAL,Máster Universitario en Investigación en Administración y Economía de la Empresa (interuniversitario),CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+722,USAL,Máster Universitario en Orientación Educativa,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+730,UPNA,Doble Máster Universitario en Profesorado de Educación Secundaria y en Historia y Memoria,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+732,UPNA,Master in International Business,CIENCIAS_SOCIALES_JURIDICAS,RELACIONES_INTERNACIONALES
+734,UPNA,Máster Interuniversitario en Derecho Privado Patrimonial,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+738,UPNA,"Máster Interuniversitario en Gestión, Organización y Economía de la Empresa Management, Organization, and Business Economics (MMOBE)",CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+742,UPNA,Máster Universitario en Acceso a la Abogacía y a la Procura,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+743,UPNA,"Máster Universitario en Asesoramiento Fiscal, Laboral y Contable",CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+746,UPNA,Máster Universitario en Dirección de Empresas (MBA),CIENCIAS_SOCIALES_JURIDICAS,ADE_GESTION_EMPRESARIAL
+749,UPNA,Máster Universitario en Gestión por Procesos con Sistemas Integrados de Información (ERP),CIENCIAS_SOCIALES_JURIDICAS,ADE_GESTION_EMPRESARIAL
+759,UPNA,"Máster Universitario en Intervención Social con Individuos, Familias y Grupos",CIENCIAS_SOCIALES_JURIDICAS,TRABAJO_SOCIAL
+764,UPNA,Máster Universitario en Prevención de Riesgos Laborales,CIENCIAS_SOCIALES_JURIDICAS,RRHH_ORGANIZACION
+765,UPNA,Máster Universitario en Profesorado de Educación Secundaria,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+772,EHU,Máster Interuniversitario en Bioética y Bioderecho,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+780,EHU,Máster Universitario en Abogacía y Procura,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+783,EHU,Máster Universitario en Antropología Social,CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+788,EHU,Máster Universitario en Auditoría de Cuentas y Contabilidad Superior,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+789,EHU,Máster Universitario en Banca y Finanzas Cuantitativas,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+794,EHU,Máster Universitario en Ciencias Actuariales y Financieras,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+795,EHU,Máster Universitario en Ciencias de la Actividad Física y del Deporte,CIENCIAS_SOCIALES_JURIDICAS,CIENCIAS_DEPORTE_EF
+796,EHU,Máster Universitario en Comunicación Multimedia UPV/EHU - EITB / Multimedia Komunikazioa UPV/EHU-EITB,CIENCIAS_SOCIALES_JURIDICAS,COMUNICACION_PERIODISMO
+800,EHU,Máster Universitario en Derechos Fundamentales y Poderes Públicos,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+801,EHU,Máster Universitario en Desarrollo y Cooperación Internacional,CIENCIAS_SOCIALES_JURIDICAS,RELACIONES_INTERNACIONALES
+802,EHU,Máster Universitario en Dirección Empresarial desde la Innovación y la Internacionalización,CIENCIAS_SOCIALES_JURIDICAS,ADE_GESTION_EMPRESARIAL
+804,EHU,Máster Universitario en Economía Social y Solidaria,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+805,EHU,Máster Universitario en Economía: Aplicaciones Empíricas y Políticas / Master in Economics: Empirical Applications and Policies - INTERNACIONAL,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+806,EHU,Máster Universitario en Economía: Instrumentos del Análisis Económico,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+807,EHU,Máster Universitario en Estudios Feministas y de Género,CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+808,EHU,Máster Universitario en Estudios Internacionales,CIENCIAS_SOCIALES_JURIDICAS,RELACIONES_INTERNACIONALES
+812,EHU,Máster Universitario en Finanzas y Dirección Financiera,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+813,EHU,"Máster Universitario en Formación del Profesorado de Educación Secundaria Obligatoria y Bachillerato, Formación Profesional y Enseñanzas de Idiomas (presencial)",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+814,EHU,Máster Universitario en Gestión de los Recursos Humanos y del Empleo,CIENCIAS_SOCIALES_JURIDICAS,RRHH_ORGANIZACION
+815,EHU,Máster Universitario en Globalización y Desarrollo,CIENCIAS_SOCIALES_JURIDICAS,RELACIONES_INTERNACIONALES
+816,EHU,Máster Universitario en Gobernanza y Estudios Políticos,CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+828,EHU,Máster Universitario en Internacional en Sociología Jurídica / International Master in Sociology of Law,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+830,EHU,Máster Universitario en Investigación en Comunicación,CIENCIAS_SOCIALES_JURIDICAS,COMUNICACION_PERIODISMO
+831,EHU,Máster Universitario en Investigación en Ámbitos Socioeducativos,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+837,EHU,Máster Universitario en Modelos y Áreas de Investigación en Ciencias Sociales,CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+838,EHU,Máster Universitario en Neurociencia Cognitiva del Lenguaje/ Cognitive Neuroscience of Language,CIENCIAS_SOCIALES_JURIDICAS,PSICOLOGIA
+840,EHU,Máster Universitario en Participación y Desarrollo Comunitario,CIENCIAS_SOCIALES_JURIDICAS,SOCIOLOGIA_CIENCIAS_POLITICAS
+841,EHU,Máster Universitario en Periodismo Multimedia UPV/EHU - El Correo,CIENCIAS_SOCIALES_JURIDICAS,COMUNICACION_PERIODISMO
+843,EHU,Máster Universitario en Psicodidáctica: Psicología de la Educación y Didácticas Específicas,CIENCIAS_SOCIALES_JURIDICAS,PSICOLOGIA
+845,EHU,Máster Universitario en Psicología de las Organizaciones e Intervención Psicosocial,CIENCIAS_SOCIALES_JURIDICAS,PSICOLOGIA
+846,EHU,"Máster Universitario en Psicología: Individuo, Grupo, Organización y Cultura",CIENCIAS_SOCIALES_JURIDICAS,PSICOLOGIA
+850,EHU,Máster Universitario en Seguridad y Salud en el Trabajo,CIENCIAS_SOCIALES_JURIDICAS,RRHH_ORGANIZACION
+851,EHU,Máster Universitario en Soberanía en los Pueblos de Europa/Subiranotasuna Europako Herrietan,CIENCIAS_SOCIALES_JURIDICAS,RELACIONES_INTERNACIONALES
+852,EHU,"Máster Universitario en Tecnología, Aprendizaje y Educación",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+876,UCLM,Doble Título: M. en Estrategia y Marketing de la Empresa + M. en Dirección de Empresas Turísticas,CIENCIAS_SOCIALES_JURIDICAS,TURISMO_HOSTELERIA
+877,UCLM,M.U. en Enseñanza Bilingüe y TIC para Infantil y Primaria,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+878,UCLM,"Doble Título: M. en Profesor de ESO, Bachillerato, FP y Enseñanza de Idiomas + M. en Investigación en Letras y Humanidades",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+879,UCLM,M.U. en Crecimiento y Desarrollo Sostenible,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+880,UCLM,"M.U. en Profesor de Educación Secundaria Obligatoria y Bachillerato, FP y Enseñanza de Idiomas",CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+881,UCLM,M. Interuniversitario en Banca y Finanzas Cuantitativas (Interuniversitario),CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+882,UCLM,M.U. en Investigación en Ciencias del Deporte,CIENCIAS_SOCIALES_JURIDICAS,CIENCIAS_DEPORTE_EF
+883,UCLM,M.U. en Transformaciones del Trabajo y Gestión de Personas en la Era Digital,CIENCIAS_SOCIALES_JURIDICAS,RRHH_ORGANIZACION
+884,UCLM,M.U. en Modelización y Análisis de Datos Económicos,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+885,UCLM,M.U. en Auditoría Pública,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+886,UCLM,M.U. en Estrategia y Marketing de la Empresa,CIENCIAS_SOCIALES_JURIDICAS,MARKETING_PUBLICIDAD
+887,UCLM,M.U. en Criminología y Delincuencia Juvenil,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+888,UCLM,M.U. en Acceso a la Abogacía y a la Procura,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+889,UCLM,M.U. en Dirección de Empresas Turísticas,CIENCIAS_SOCIALES_JURIDICAS,TURISMO_HOSTELERIA
+890,UCLM,M.U. en Fiscalidad Internacional y Europea,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+891,UCLM,M.U. en Educación Física en Educación Primaria y Deporte en Edad Escolar,CIENCIAS_SOCIALES_JURIDICAS,CIENCIAS_DEPORTE_EF
+892,UCLM,M.U. en Iniciativa Empresarial: Análisis y Estrategias,CIENCIAS_SOCIALES_JURIDICAS,ADE_GESTION_EMPRESARIAL
+893,UCLM,M.U. en Auditoría de Cuentas,CIENCIAS_SOCIALES_JURIDICAS,ECONOMIA_FINANZAS
+894,UCLM,M.U. en Derecho Constitucional,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+895,UCLM,M.U. en Investigación e Innovación Educativa,CIENCIAS_SOCIALES_JURIDICAS,EDUCACION_PEDAGOGIA
+896,UCLM,M.U. en Producción y Comunicación Cultural,CIENCIAS_SOCIALES_JURIDICAS,COMUNICACION_PERIODISMO
+897,UCLM,M.U. en Consultoría y Asesoría Financiera y Fiscal,CIENCIAS_SOCIALES_JURIDICAS,DERECHO_CIENCIAS_JURIDICAS
+30,UAL,Máster en Ingeniería Agronómica,INGENIERIA_ARQUITECTURA,ING_AGROFORESTAL
+31,UAL,Máster en Ingeniería Industrial,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+32,UAL,Máster en Ingeniería Informática,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+33,UAL,Máster en Ingeniería Informática — Dual,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+34,UAL,Máster en Ingeniería Química,INGENIERIA_ARQUITECTURA,ING_QUIMICA_MATERIALES
+48,UAL,Máster en Prevención de Riesgos Laborales,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+52,UAL,Máster en Representación y Diseño en Ingeniería y Arquitectura,INGENIERIA_ARQUITECTURA,ING_CIVIL_ARQUITECTURA
+54,UAL,Máster en Transformación digital de empresas,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+55,UAL,Máster en Transformación digital de empresas — Agroalimentario,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+91,UCA,Máster en Ingeniería Acústica,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+92,UCA,Máster en Ingeniería Industrial,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+93,UCA,Máster en Ingeniería Industrial (Algeciras),INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+94,UCA,Máster en Ingeniería Naval y Oceánica,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+95,UCA,Máster en Ingeniería Química,INGENIERIA_ARQUITECTURA,ING_QUIMICA_MATERIALES
+96,UCA,"Máster en Ingeniería de Caminos, Canales y Puertos",INGENIERIA_ARQUITECTURA,ING_CIVIL_ARQUITECTURA
+97,UCA,Máster en Ingeniería de Fabricación,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+98,UCA,Máster en Ingeniería de Sistemas y de la Computación (Investigación),INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+107,UCA,Máster en Logística y Gestión de Operaciones (vínculo a ETSIA Algeciras),INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+115,UCA,Máster en Petroquímica y Tecnologías del Hidrógeno,INGENIERIA_ARQUITECTURA,ING_QUIMICA_MATERIALES
+116,UCA,Máster en Petroquímica y Tecnologías del Hidrógeno,INGENIERIA_ARQUITECTURA,ING_QUIMICA_MATERIALES
+118,UCA,Máster en Prevención de Riesgos Laborales,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+119,UCA,Máster en Prevención de Riesgos Laborales (Algeciras),INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+127,UCA,Máster en Seguridad Informática (Ciberseguridad),INGENIERIA_ARQUITECTURA,CIBERSEGURIDAD_IA
+128,UCA,Máster en Seguridad y Protección Marítima,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+129,UCA,Máster en Transporte Marítimo,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+134,UCO,"Máster Doble en Hidráulica Ambiental y Geomática, Teledetección y Modelos Espaciales Aplicado a la Gestión Forestal",INGENIERIA_ARQUITECTURA,ING_CIVIL_ARQUITECTURA
+139,UCO,Máster en Agroecología: Un Enfoque de Transformación Sustentable de los Sistemas Agroalimentarios,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+143,UCO,Máster en Bioeconomía Circular y Sostenibilidad (,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+160,UCO,"Máster en Geomática, Teledetección y Modelos Espaciales Aplicados a la Gestión Forestal",INGENIERIA_ARQUITECTURA,ING_CIVIL_ARQUITECTURA
+164,UCO,Máster en Gestión del Fuego en Paisajes Forestales,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+165,UCO,Máster en Herramientas Químicas para la Empresa Agroalimentaria y Medioambiental,INGENIERIA_ARQUITECTURA,ING_QUIMICA_MATERIALES
+166,UCO,Máster en Hidráulica Ambiental,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+167,UCO,"Máster en Ingenieria De Montes + Geomática, Teledetección Y Modelos Espaciales Aplicados A La Gestión Forestal",INGENIERIA_ARQUITECTURA,ING_AGROFORESTAL
+168,UCO,Máster en Ingeniería Agronómica,INGENIERIA_ARQUITECTURA,ING_AGROFORESTAL
+169,UCO,Máster en Ingeniería Agronómica + Estrategias Para El Desarrollo Rural Y Territorial,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+170,UCO,Máster en Ingeniería Agronómica + Hidráulica Ambiental (Especialidad Gestión Integral De Cuencas),INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+171,UCO,Máster en Ingeniería Agronómica + Protección Vegetal,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+172,UCO,Máster en Ingeniería Agronómica + Representación Y Diseño En Ingeniería Y Arquitectura,INGENIERIA_ARQUITECTURA,ING_CIVIL_ARQUITECTURA
+173,UCO,Máster en Ingeniería Agronómica + Transformación Digital Del Sector Agroalimentario Y Forestal,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+174,UCO,Máster en Ingeniería De Montes + Estrategias Para El Desarrollo Rural Y Territorial,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+175,UCO,Máster en Ingeniería De Montes + Gestión Del Fuego En Paisajes Forestales,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+176,UCO,Máster en Ingeniería De Montes + Hidráulica Ambiental (Especialidad Gestión Integral De Cuencas),INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+177,UCO,Máster en Ingeniería De Montes + Protección Vegetal,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+178,UCO,Máster en Ingeniería De Montes + Representación Y Diseño En Ingeniería Y Arquitectura,INGENIERIA_ARQUITECTURA,ING_CIVIL_ARQUITECTURA
+179,UCO,Máster en Ingeniería De Montes + Transformación Digital Del Sector Agroalimentario Y Forestal,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+180,UCO,Máster en Ingeniería Industrial,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+181,UCO,Máster en Ingeniería Química,INGENIERIA_ARQUITECTURA,ING_QUIMICA_MATERIALES
+182,UCO,Máster en Ingeniería de Minas,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+183,UCO,Máster en Ingeniería de Montes,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+184,UCO,Máster en Inteligencia Artificial Aplicada a Entornos Empresariales y Financieros,INGENIERIA_ARQUITECTURA,CIBERSEGURIDAD_IA
+185,UCO,Máster en Inteligencia Computacional e Internet de las Cosas,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+201,UCO,Máster en Prevención de Riesgos Laborales,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+226,UCO,Máster en Química Sanitaria,INGENIERIA_ARQUITECTURA,ING_QUIMICA_MATERIALES
+227,UCO,Máster en Representación y Diseño en Ingeniería y Arquitectura,INGENIERIA_ARQUITECTURA,ING_CIVIL_ARQUITECTURA
+231,UCO,Máster en Tecnologías Avanzadas de Materiales para la Construcción Sostenible,INGENIERIA_ARQUITECTURA,ING_QUIMICA_MATERIALES
+233,UCO,Máster en Transformación Digital del Sector Agroalimentario y Forestal,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+242,UGR,Máster en Ciencia Y Tecnología En Patrimonio Arquitectónico,INGENIERIA_ARQUITECTURA,ING_CIVIL_ARQUITECTURA
+249,UNICAN,Master Universitario en Ingeniería Náutica y Gestión Marítima,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+259,UNICAN,Máster Universitario en Costas y Puertos,INGENIERIA_ARQUITECTURA,ING_CIVIL_ARQUITECTURA
+271,UNICAN,Máster Universitario en Ingeniería Industrial,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+272,UNICAN,Máster Universitario en Ingeniería Informática,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+273,UNICAN,Máster Universitario en Ingeniería Marina,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+274,UNICAN,Máster Universitario en Ingeniería Química,INGENIERIA_ARQUITECTURA,ING_QUIMICA_MATERIALES
+275,UNICAN,"Máster Universitario en Ingeniería de Caminos, Canales y Puertos",INGENIERIA_ARQUITECTURA,ING_CIVIL_ARQUITECTURA
+276,UNICAN,Máster Universitario en Ingeniería de Minas,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+277,UNICAN,Máster Universitario en Ingeniería de Telecomunicación,INGENIERIA_ARQUITECTURA,TELECOMUNICACIONES_REDES
+278,UNICAN,Máster Universitario en Ingeniería y Gestión Ambiental,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+280,UNICAN,"Máster Universitario en Integridad y Durabilidad de Materiales, Componentes y Estructuras",INGENIERIA_ARQUITECTURA,ING_QUIMICA_MATERIALES
+283,UNICAN,Máster Universitario en Investigación en Ingeniería Industrial,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+291,UNIOVI,Doble Máster Universitario en Ingeniería Industrial e Ingeniería Energética,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+303,UNIOVI,Máster Universitario en Ciencia y Tecnología de Materiales,INGENIERIA_ARQUITECTURA,ING_QUIMICA_MATERIALES
+306,UNIOVI,Máster Universitario en Conversión de Energía Eléctrica y Sistemas de Potencia,INGENIERIA_ARQUITECTURA,ING_ELECTRICA_ELECTRONICA
+307,UNIOVI,Máster Universitario en Dirección de Proyectos,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+317,UNIOVI,Máster Universitario en Geotecnología y Desarrollo de Proyectos SIG,INGENIERIA_ARQUITECTURA,ING_CIVIL_ARQUITECTURA
+320,UNIOVI,Máster Universitario en Ingeniería Energética,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+321,UNIOVI,Máster Universitario en Ingeniería Industrial,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+322,UNIOVI,Máster Universitario en Ingeniería Informática,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+323,UNIOVI,Máster Universitario en Ingeniería Mecatrónica,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+324,UNIOVI,Máster Universitario en Ingeniería Química,INGENIERIA_ARQUITECTURA,ING_QUIMICA_MATERIALES
+325,UNIOVI,Máster Universitario en Ingeniería Web,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+326,UNIOVI,Máster Universitario en Ingeniería de Automatización e Informática Industrial,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+327,UNIOVI,"Máster Universitario en Ingeniería de Caminos, Canales y Puertos",INGENIERIA_ARQUITECTURA,ING_CIVIL_ARQUITECTURA
+328,UNIOVI,Máster Universitario en Ingeniería de Minas,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+329,UNIOVI,Máster Universitario en Ingeniería de Telecomunicación,INGENIERIA_ARQUITECTURA,TELECOMUNICACIONES_REDES
+330,UNIOVI,"Máster Universitario en Integridad y Durabilidad de Materiales, Componentes y Estructuras",INGENIERIA_ARQUITECTURA,ING_QUIMICA_MATERIALES
+336,UNIOVI,Máster Universitario en Náutica y Gestión del Transporte Marítimo,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+339,UNIOVI,Máster Universitario en Prevención de Riesgos Laborales,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+347,UNIOVI,Máster Universitario en Tecnologías Marinas y de Mantenimiento,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+355,UDC,Máster Interuniversitario en Ciberseguridad,INGENIERIA_ARQUITECTURA,CIBERSEGURIDAD_IA
+358,UDC,Máster Interuniversitario en Computación de Altas Prestaciones / High Performance Computing,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+359,UDC,Máster Interuniversitario en Dirección Integrada de Proyectos,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+364,UDC,Máster Interuniversitario en Fabricación Aditiva,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+366,UDC,Máster Interuniversitario en Gestión Sostenible del Agua,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+367,UDC,Máster Interuniversitario en Informática Industrial y Robótica,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+368,UDC,Máster Interuniversitario en Inteligencia Artificial,INGENIERIA_ARQUITECTURA,CIBERSEGURIDAD_IA
+372,UDC,Máster Interuniversitario en Matemática Industrial,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+374,UDC,Máster Interuniversitario en Realidad Extendida,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+376,UDC,Máster Interuniversitario en Visión por Computador,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+379,UDC,Máster Universitario en Bioinformática para Ciencias de la Salud,INGENIERIA_ARQUITECTURA,ING_BIOMEDICA_BIOTECNOLOGIA
+385,UDC,Máster Universitario en Desafío de las Ciudades,INGENIERIA_ARQUITECTURA,ING_CIVIL_ARQUITECTURA
+387,UDC,"Máster Universitario en Diseño, Desarrollo y Comercialización de Videojuegos",INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+388,UDC,Máster Universitario en Edificación Sostenible,INGENIERIA_ARQUITECTURA,ING_CIVIL_ARQUITECTURA
+389,UDC,Máster Universitario en Eficiencia Energética y Sostenibilidad,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+392,UDC,Máster Universitario en Ingeniería Marina,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+393,UDC,Máster Universitario en Ingeniería en Diseño Industrial,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+394,UDC,Máster Universitario en Ingeniería en Informática,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+395,UDC,Máster Universitario en Internet de las Cosas,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+398,UDC,Máster Universitario en Náutica y Transporte Marítimo,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+406,UDC,Máster Universitario en Rehabilitación Arquitectónica,INGENIERIA_ARQUITECTURA,ING_CIVIL_ARQUITECTURA
+419,USC,Máster Universitario en Computación de Altas Prestaciones (Presencial),INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+422,USC,Máster Universitario en Desafíos de las Ciudades,INGENIERIA_ARQUITECTURA,ING_CIVIL_ARQUITECTURA
+426,USC,Máster Universitario en Dirección de Proyectos (2ª edición),INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+439,USC,Máster Universitario en Gestión Sostenible del Agua,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+446,USC,Máster Universitario en Ingeniería Agronómica (2ª edición),INGENIERIA_ARQUITECTURA,ING_AGROFORESTAL
+447,USC,Máster Universitario en Ingeniería Ambiental (3ª ed),INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+448,USC,Máster Universitario en Ingeniería Química y Bioprocesos (2ª edición),INGENIERIA_ARQUITECTURA,ING_QUIMICA_MATERIALES
+449,USC,Máster Universitario en Ingeniería de Montes (2ª edición),INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+451,USC,Máster Universitario en Intelixencia Artificial,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+452,USC,Máster Universitario en Internet das Cousas - IoT,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+459,USC,Máster Universitario en Matemática Industrial,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+466,USC,Máster Universitario en Planificación y Gestión Territorial,INGENIERIA_ARQUITECTURA,ING_CIVIL_ARQUITECTURA
+476,USC,Máster Universitario en Sistemas Aéreos no Tripulados,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+477,USC,Máster Universitario en Tecnologías de Análisis de Datos Masivos: Big Data,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+480,USC,Máster Universitario en Visión por Computador (Computer Vision),INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+483,UVIGO,Maestría en Ingeniería de Minas,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+498,UVIGO,Máster Universitario en Fabricación Aditiva,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+501,UVIGO,Máster Universitario en Gestión de las TIC para la Defensa,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+503,UVIGO,Máster Universitario en Ingeniería Aeronáutica,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+504,UVIGO,Máster Universitario en Ingeniería de Telecomunicaciones,INGENIERIA_ARQUITECTURA,TELECOMUNICACIONES_REDES
+511,UVIGO,Máster Universitario en Matemática Industrial,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+512,UVIGO,Máster Universitario en Mecatrónica,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+517,UVIGO,Máster Universitario en Prevención de Riesgos Laborales,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+518,UVIGO,Máster Universitario en Realidad Extendida SEMIPRESENCIAL,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+522,UVIGO,Máster en Ciberseguridad,INGENIERIA_ARQUITECTURA,CIBERSEGURIDAD_IA
+523,UVIGO,Máster en Ciencias y Tecnologías de la Información Cuántica,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+526,UVIGO,Máster en Dirección Integrada de Proyectos,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+533,UVIGO,Máster en Gestión Sostenible del Agua,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+534,UVIGO,Máster en Gestión de la Cadena de Suministro e Innovación,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+535,UVIGO,Máster en Ingeniería Automotriz,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+536,UVIGO,Máster en Ingeniería Biomédica,INGENIERIA_ARQUITECTURA,ING_BIOMEDICA_BIOTECNOLOGIA
+537,UVIGO,Máster en Ingeniería Industrial,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+538,UVIGO,Máster en Ingeniería Informática,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+539,UVIGO,Máster en Inteligencia Artificial,INGENIERIA_ARQUITECTURA,CIBERSEGURIDAD_IA
+540,UVIGO,Máster en Internet de las Cosas (IoT),INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+542,UVIGO,Máster en Retos Urbanos,INGENIERIA_ARQUITECTURA,ING_CIVIL_ARQUITECTURA
+543,UVIGO,Máster en Sistemas Aéreos No Tripulados,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+545,UVIGO,Máster en Visión por Computador,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+549,UBU,"Máster Interuversitario en Integridad y Durabilidad de Materiales, Componentes y Estructuras",INGENIERIA_ARQUITECTURA,ING_QUIMICA_MATERIALES
+556,UBU,"Máster Universitario en Gestión, Eficiencia Energética y Rehabilitación de la Edificación",INGENIERIA_ARQUITECTURA,ING_CIVIL_ARQUITECTURA
+558,UBU,Máster Universitario en Ingeniería Biomédica,INGENIERIA_ARQUITECTURA,ING_BIOMEDICA_BIOTECNOLOGIA
+559,UBU,"Máster Universitario en Ingeniería de Caminos, Canales y Puertos",INGENIERIA_ARQUITECTURA,ING_CIVIL_ARQUITECTURA
+560,UBU,Máster Universitario en Ingeniería y Gestión Agrosostenible,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+579,USAL,Máster Universitario en Ciberseguridad Curso,INGENIERIA_ARQUITECTURA,CIBERSEGURIDAD_IA
+610,USAL,Máster Universitario en Ingeniería Agronómica,INGENIERIA_ARQUITECTURA,ING_AGROFORESTAL
+611,USAL,Máster Universitario en Ingeniería Industrial,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+612,USAL,Máster Universitario en Ingeniería Informática,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+613,USAL,Máster Universitario en Ingeniería Mecatrónica,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+614,USAL,Máster Universitario en Ingeniería Química,INGENIERIA_ARQUITECTURA,ING_QUIMICA_MATERIALES
+637,USAL,Máster Universitario en Sistemas Inteligentes,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+654,UVA,Máster Universitario en Arquitectura,INGENIERIA_ARQUITECTURA,ING_CIVIL_ARQUITECTURA
+660,UVA,Máster Universitario en Dirección de proyectos,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+662,UVA,Máster Universitario en Energía: Aplicaciones de Termofluidos para la Transición Energética,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+667,UVA,Máster Universitario en Gestión Forestal basada en Ciencia de Datos,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+668,UVA,"Máster Universitario en Gestión de la Prevención de Riesgos Laborales, Calidad y Medio Ambiente",INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+669,UVA,Máster Universitario en Ingeniería Agronómica,INGENIERIA_ARQUITECTURA,ING_AGROFORESTAL
+670,UVA,Máster Universitario en Ingeniería Ambiental,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+671,UVA,Máster Universitario en Ingeniería Biomédica,INGENIERIA_ARQUITECTURA,ING_BIOMEDICA_BIOTECNOLOGIA
+672,UVA,Máster Universitario en Ingeniería Industrial,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+673,UVA,Máster Universitario en Ingeniería Informática (presencial),INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+674,UVA,Máster Universitario en Ingeniería Química,INGENIERIA_ARQUITECTURA,ING_QUIMICA_MATERIALES
+675,UVA,Máster Universitario en Ingeniería de Automoción,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+676,UVA,Máster Universitario en Ingeniería de Diseño Industrial,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+677,UVA,Máster Universitario en Ingeniería de Montes,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+678,UVA,Máster Universitario en Ingeniería de Telecomunicación,INGENIERIA_ARQUITECTURA,TELECOMUNICACIONES_REDES
+679,UVA,Máster Universitario en Ingeniería de la Bioenergía y Sostenibilidad Energétic Semipresencial,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+683,UVA,"Máster Universitario en Investigación e Innovación en Arquitectura. Intervención en el Patrimonio, Rehabilitación y Regeneración",INGENIERIA_ARQUITECTURA,ING_CIVIL_ARQUITECTURA
+684,UVA,Máster Universitario en Logística,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+696,USAL,Master Universitario en Incendios Forestales. Ciencia y Gestión Integral (interuniversitario),INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+708,USAL,Máster Universitario en Geoinformática para la Gestión de Recursos Naturales,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+711,USAL,Máster Universitario en Ingeniería Aeronáutica,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+712,USAL,Máster Universitario en Ingeniería Agronómica,INGENIERIA_ARQUITECTURA,ING_AGROFORESTAL
+713,USAL,Máster Universitario en Ingeniería Industrial,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+714,USAL,Máster Universitario en Ingeniería Informática,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+715,USAL,Máster Universitario en Ingeniería Minera y de Recursos Energéticos,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+719,USAL,Máster Universitario en Investigación en Ciberseguridad (presencial),INGENIERIA_ARQUITECTURA,CIBERSEGURIDAD_IA
+723,USAL,Máster Universitario en Producción en Industrias Farmacéutica,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+725,USAL,Máster Universitario en Robótica e Inteligencia ArtificialSemi-Presencial,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+726,UPNA,Doble Máster Universitario en Agrobiología Ambiental y Ciencias Naturales,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+727,UPNA,Doble Máster Universitario en Ingeniería Informática y en Ciberseguridad,INGENIERIA_ARQUITECTURA,CIBERSEGURIDAD_IA
+728,UPNA,Doble Máster Universitario en Ingeniería de Telecomunicación y en Ciberseguridad,INGENIERIA_ARQUITECTURA,TELECOMUNICACIONES_REDES
+729,UPNA,Doble Máster Universitario en Ingeniería de Telecomunicación y en Comunicaciones Avanzadas y Visión Artificial,INGENIERIA_ARQUITECTURA,TELECOMUNICACIONES_REDES
+731,UPNA,Doble máster universitario en Ingeniería Industrial y Dirección de Empresas,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+733,UPNA,Máster Interuniversitario en Agrobiología Ambiental,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+735,UPNA,Máster Interuniversitario en Dirección de Proyectos,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+736,UPNA,Máster Interuniversitario en Enología Innovadora,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+737,UPNA,Máster Interuniversitario en Gestión de Suelos y Agua,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+739,UPNA,"Máster Interuniversitario en Modelización e Investigación Matemática, Estadística y Computación",INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+741,UPNA,Máster Interuniversitario en Química Sintética e Industrial,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+744,UPNA,Máster Universitario en Ciberseguridad,INGENIERIA_ARQUITECTURA,CIBERSEGURIDAD_IA
+745,UPNA,Máster Universitario en Comunicaciones Avanzadas y Visión Artificial,INGENIERIA_ARQUITECTURA,TELECOMUNICACIONES_REDES
+748,UPNA,Máster Universitario en Energías Renovables: Conversión Eléctrica e Integración en Red de Sistemas Eólicos y Fotovoltaicos,INGENIERIA_ARQUITECTURA,ING_ELECTRICA_ELECTRONICA
+752,UPNA,Máster Universitario en Ingeniería Agronómica,INGENIERIA_ARQUITECTURA,ING_AGROFORESTAL
+753,UPNA,Máster Universitario en Ingeniería Biomédica,INGENIERIA_ARQUITECTURA,ING_BIOMEDICA_BIOTECNOLOGIA
+754,UPNA,Máster Universitario en Ingeniería Industrial,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+755,UPNA,Máster Universitario en Ingeniería Informática,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+756,UPNA,Máster Universitario en Ingeniería Mecánica Aplicada y Computacional,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+757,UPNA,Máster Universitario en Ingeniería de Materiales y Fabricación,INGENIERIA_ARQUITECTURA,ING_QUIMICA_MATERIALES
+758,UPNA,Máster Universitario en Ingeniería de Telecomunicación,INGENIERIA_ARQUITECTURA,TELECOMUNICACIONES_REDES
+763,UPNA,Máster Universitario en Machine Learning,INGENIERIA_ARQUITECTURA,CIBERSEGURIDAD_IA
+768,UPNA,Máster Universitario en Sistemas de Información Geográfica y Teledetección,INGENIERIA_ARQUITECTURA,ING_CIVIL_ARQUITECTURA
+769,UPNA,Máster Universitario en Wind Energy Engineering,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+770,UPNA,Máster Universitarion en Tecnología y Sostenibilidad en la Industria Alimentaria,INGENIERIA_ARQUITECTURA,ING_QUIMICA_MATERIALES
+785,EHU,Máster Universitario en Análisis y Procesamiento del Lenguaje / Hizkuntzaren Azterketa eta Prozesamendua - INTERNACIONAL,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+786,EHU,Máster Universitario en Arquitectura,INGENIERIA_ARQUITECTURA,ING_CIVIL_ARQUITECTURA
+793,EHU,Máster Universitario en Ciencia y Tecnología Espacial,INGENIERIA_ARQUITECTURA,ING_ELECTRICA_ELECTRONICA
+799,EHU,Máster Universitario en Control en Redes Eléctricas Inteligentes y Generación Distribuida/Control in Smartgrids and Distributed Generation - INTERNACIONAL,INGENIERIA_ARQUITECTURA,ING_ELECTRICA_ELECTRONICA
+803,EHU,Máster Universitario en Dirección de Proyectos - INTERNACIONAL,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+809,EHU,Máster Universitario en Fabricación Digital/ Master in Digital Manufacturing - DUAL,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+817,EHU,Máster Universitario en Ingeniería Computacional y Sistemas Inteligentes,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+818,EHU,Máster Universitario en Ingeniería Industrial,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+819,EHU,Máster Universitario en Ingeniería Mecánica,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+820,EHU,"Máster Universitario en Ingeniería de Control, Automatización y Robótica",INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+821,EHU,Máster Universitario en Ingeniería de Energía Sostenible (plan nuevo 2025/2026),INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+822,EHU,Máster Universitario en Ingeniería de Infraestructuras y Construcción Sostenibles - DUAL,INGENIERIA_ARQUITECTURA,ING_CIVIL_ARQUITECTURA
+823,EHU,Máster Universitario en Ingeniería de Materiales Avanzados,INGENIERIA_ARQUITECTURA,ING_QUIMICA_MATERIALES
+824,EHU,Máster Universitario en Ingeniería de Sistemas Empotrados - DUAL,INGENIERIA_ARQUITECTURA,ING_ELECTRICA_ELECTRONICA
+825,EHU,Máster Universitario en Ingeniería de Telecomunicación,INGENIERIA_ARQUITECTURA,TELECOMUNICACIONES_REDES
+826,EHU,Máster Universitario en Ingeniería de la Construcción,INGENIERIA_ARQUITECTURA,ING_CIVIL_ARQUITECTURA
+827,EHU,Máster Universitario en Ingeniería en Organización Industrial,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+898,UCLM,M.U. en Inteligencia Artificial,INGENIERIA_ARQUITECTURA,CIBERSEGURIDAD_IA
+899,UCLM,M.U. en Arquitectura,INGENIERIA_ARQUITECTURA,ING_CIVIL_ARQUITECTURA
+900,UCLM,Doble Título: M. en Ingeniería Agronómica + M. en Iniciativa Empresarial: Análisis y Estrategias,INGENIERIA_ARQUITECTURA,ING_AGROFORESTAL
+901,UCLM,M.U. en Ingeniería Informática,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+902,UCLM,M.U. en Energías Renovables,INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+903,UCLM,M.U. en Ingeniería Industrial (E.T.S.I.I. Albacete) - Bilingüe/Castellano,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+904,UCLM,M.U. en Ingeniería Química - Sello de Calidad Europeo,INGENIERIA_ARQUITECTURA,ING_QUIMICA_MATERIALES
+905,UCLM,M.U. en Prevención de Riesgos Laborales,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+906,UCLM,M.U. en Ingeniería Industrial (E.T.S.I.I. Ciudad Real) - Bilingüe/Castellano,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+907,UCLM,M.U. en Big Data y Computación en la Nube,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+908,UCLM,M.U. en Ingeniería Agronómica (E.T.S.I.A. Ciudad Real),INGENIERIA_ARQUITECTURA,ING_AGROFORESTAL
+909,UCLM,M.U. en Dirección Estratégica en Tecnologías de la Información,INGENIERIA_ARQUITECTURA,ING_INFORMATICA_SOFTWARE
+910,UCLM,M.U. en Ingeniería Agronómica (E.T.S.I.A.M. Albacete),INGENIERIA_ARQUITECTURA,ING_AGROFORESTAL
+911,UCLM,M.U. en Ingeniería de Montes (E.T.S.I.A.M. Albacete),INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+912,UCLM,M.U. en Robótica y Automática,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+913,UCLM,M.U. en Ingeniería de Telecomunicación,INGENIERIA_ARQUITECTURA,TELECOMUNICACIONES_REDES
+914,UCLM,M.U. Erasmus Mundus en Ingeniería de Bioproductos y Biomasa Sostenible (Interuniversitario),INGENIERIA_ARQUITECTURA,ING_ENERGETICA_RENOVABLES
+915,UCLM,M.U. en Ingeniería de Minas,INGENIERIA_ARQUITECTURA,ING_INDUSTRIAL_MECANICA
+916,UCLM,"M.U. en Ingeniería de Caminos, Canales y Puertos (Bilingüe) - Sello de Calidad Europeo",INGENIERIA_ARQUITECTURA,ING_CIVIL_ARQUITECTURA
