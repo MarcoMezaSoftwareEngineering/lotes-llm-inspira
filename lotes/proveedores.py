@@ -152,17 +152,29 @@ class Claude(ProveedorREST):
     url = "https://api.anthropic.com/v1/messages"
 
     async def completar(self, mensajes, modelo, temperatura) -> RespuestaLLM:
+        # Con la versión 2026-10-21 de la API, enviar temperature devuelve 400: la
+        # temperatura de la config no se usa aquí. El razonamiento se regula con
+        # `effort`; para clasificar basta "low" (menos tokens y menos costo).
         cuerpo = {
             "model": modelo,
-            "max_tokens": 4096,
-            "temperature": temperatura,
+            "max_tokens": 8000,
+            "output_config": {"effort": "low"},
             "system": "\n".join(m["content"] for m in mensajes if m["role"] == "system"),
             "messages": [m for m in mensajes if m["role"] != "system"],
         }
-        cabeceras = {"x-api-key": self.api_key, "anthropic-version": "2023-06-01"}
+        cabeceras = {"x-api-key": self.api_key, "anthropic-version": "2026-10-21"}
         d = await self._post(self.url, cabeceras, cuerpo)
+        motivo = d.get("stop_reason")
+        if motivo in ("refusal", "max_tokens"):
+            raise ErrorProveedor(f"{self.nombre} terminó con stop_reason={motivo}", status=422)
+        # La respuesta puede traer bloques de razonamiento antes del texto.
+        textos = [b.get("text", "") for b in d.get("content", []) if b.get("type") == "text"]
+        if not textos:
+            raise ErrorProveedor(
+                f"respuesta inesperada de {self.nombre}: sin bloque de texto", status=422
+            )
         return RespuestaLLM(
-            texto=_extraer(d, ["content", 0, "text"], self.nombre),
+            texto="".join(textos),
             tokens_entrada=_extraer(d, ["usage", "input_tokens"], self.nombre),
             tokens_salida=_extraer(d, ["usage", "output_tokens"], self.nombre),
         )

@@ -103,20 +103,32 @@ Las cifras varían ligeramente entre ejecuciones (el orden de las llamadas concu
 
 ### Corrida con proveedor real
 
-> **PENDIENTE.** Aún no se ha lanzado una corrida con un LLM real; no se muestran cifras inventadas. Al hacerlo, pegar aquí la tabla de `runs/<id>/reporte.md` indicando proveedor, modelo, fecha y precios usados.
+Corrida `masters-claude-haiku-5-5-p1`, 2 de diciembre de 2026: API de Claude (`claude-haiku-5-5`, `effort: low`), prompt `p1`, precios 0,10 / 0,50 USD por millón de tokens de entrada / salida. Primero se lanzaron 40 registros de prueba y luego el resto: la corrida completa reutilizó esos 40 desde SQLite sin volver a llamar al modelo.
 
 | Métrica | Valor |
 |---|---|
-| Proveedor / modelo | _pendiente_ |
-| Válidos al primer intento / tras reparación / inválidos | _pendiente_ |
-| Accuracy de rama / sub-área | _pendiente_ |
-| Costo total y por 1.000 registros | _pendiente_ |
+| Registros evaluados | 916 |
+| Válidos al primer intento | 913 (99,7 %) |
+| Válidos tras reparación | 3 (0,3 %) |
+| Inválidos (no se inventa valor) | 0 |
+| Accuracy de rama (sobre válidos) | 86,4 % |
+| Accuracy de sub-área (sobre válidos) | 68,1 % |
+| Aplicados / enviados a revisión | 761 / 155 |
+| Llamadas (de reparación) | 48 (2) |
+| Reintentos por errores transitorios | 6 |
+| Aperturas del circuit breaker | 1 |
+| Tokens entrada / salida | 121.898 / 90.573 |
+| Costo | 0,0575 USD (0,0627 USD por 1.000 registros) |
+| Latencia media por llamada (lote de 20) | 15,5 s |
+
+Lectura: el contrato JSON casi nunca falla con un modelo real (99,7 % al primer intento). Sobre los válidos, la rama se acierta en 86 % de los casos, pero la sub-área solo en 68 %, en parte por el ruido del *golden set* (ver limitaciones). Por eso 155 registros (17 %) no se aplican y van a `revision.xlsx`. Hubo 6 reintentos y 1 apertura del breaker durante la corrida, y terminó sin llamadas fallidas. Con Claude no se envía `temperature` (la versión 2026-10-21 de la API la rechaza), así que el `temperatura: 0.0` del YAML no aplica a esta corrida.
 
 ## Limitaciones conocidas
 
 - La etiqueta real es un *golden set* útil pero con ruido (p. ej. algunos másteres de psicología aparecen como medicina clínica), así que "no coincide" no siempre significa "el modelo se equivocó": por eso esos casos van a revisión humana y no se descartan.
 - Los 5 ejemplos del *few-shot* salen del mismo conjunto que se evalúa (5 de 916). Es un MVP; en un proyecto real se excluirían de la métrica.
 - El presupuesto se comprueba antes de cada llamada: las que ya estaban en vuelo pueden superarlo ligeramente.
+- Si Claude corta una respuesta (`stop_reason` `max_tokens` o `refusal`), el lote se marca como fallido sin registrar los tokens de esa llamada, así que el costo reportado queda por debajo del real; al relanzar, ese lote se repite. En la corrida real no ocurrió.
 - SQLite se usa desde un único proceso asyncio; no está pensado para varias corridas simultáneas sobre el mismo archivo.
 
 ## Estructura

@@ -18,8 +18,8 @@ modelos:
   simulado: reglas-v1
   openai: gpt-4o-mini
   gemini: gemini-2.0-flash
-  claude: claude-3-5-haiku-latest
-temperatura: 0.0
+  claude: claude-haiku-5-5
+temperatura: 0.0   # Claude (API 2026-10-21) no la usa
 tamano_lote: 20               # registros por llamada
 timeout_s: 60
 
@@ -28,7 +28,7 @@ precios:
   reglas-v1:               {entrada_1m: 0.15, salida_1m: 0.60}   # simulado: usa los de un modelo pequeño
   gpt-4o-mini:             {entrada_1m: 0.15, salida_1m: 0.60}
   gemini-2.0-flash:        {entrada_1m: 0.10, salida_1m: 0.40}
-  claude-3-5-haiku-latest: {entrada_1m: 0.80, salida_1m: 4.00}
+  claude-haiku-5-5:        {entrada_1m: 0.10, salida_1m: 0.50}   # precio hasta 100K tokens de prompt (dic. 2026)
 
 # --- Estabilidad ---
 concurrencia: {inicial: 2, maxima: 6}   # AIMD se mueve entre 1 y "maxima"

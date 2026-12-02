@@ -64,6 +64,27 @@ async def test_claude_usa_system_aparte_y_lee_usage():
     cuerpo = json.loads(caps[0].content)
     assert cuerpo["system"] == "sistema" and len(cuerpo["messages"]) == 3
     assert caps[0].headers["x-api-key"] == "clave-falsa"
+    assert caps[0].headers["anthropic-version"] == "2026-10-21"
+    assert "temperature" not in cuerpo  # la API 2026-10-21 la rechaza con 400
+    assert cuerpo["output_config"] == {"effort": "low"}
+
+
+async def test_claude_ignora_bloques_de_razonamiento():
+    r = httpx.Response(200, json={
+        "content": [{"type": "thinking", "thinking": ""}, {"type": "text", "text": '{"a": 1}'}],
+        "usage": {"input_tokens": 10, "output_tokens": 5},
+    })
+    resp = await con_respuesta(Claude, r).completar(MENSAJES, "claude-x", 0.0)
+    assert resp.texto == '{"a": 1}'
+
+
+@pytest.mark.parametrize("motivo", ["refusal", "max_tokens"])
+async def test_claude_rechazo_o_corte_no_es_reintentable(motivo):
+    r = httpx.Response(200, json={"content": [], "stop_reason": motivo,
+                                  "usage": {"input_tokens": 1, "output_tokens": 1}})
+    with pytest.raises(ErrorProveedor) as e:
+        await con_respuesta(Claude, r).completar(MENSAJES, "claude-x", 0.0)
+    assert not e.value.reintentable
 
 
 async def test_429_lleva_retry_after_y_es_reintentable():
